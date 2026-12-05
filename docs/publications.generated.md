@@ -339,7 +339,7 @@
 
 - **The impacts of incentive policies on improving private investment for rural electrification in Nigeria – A geospatial study**  
   Munir Husein, Magda Moner‐Girona, Giacomo Falchetta, et al. — Heliyon — 2024  
-  DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 25
+  DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 26
 
 - **Leapfrogging the darkness: contextualising the meaning of energy transitions for African countries**  
   Sebastian Hendrik Sterl, Rebekah G. Shirley, Mary Githinji, et al. — Progress in Energy — 2024  
@@ -543,7 +543,7 @@
 
 - **Geospatial-assisted multi-criterion analysis of solar and wind power geographical-technical-economic potential assessment**  
   Mohamed R. Elkadeem, Ali Younes, Domenico Mazzeo, et al. — Applied Energy — 2022  
-  DOI: https://doi.org/10.1016/j.apenergy.2022.119532 · Cited by: 109
+  DOI: https://doi.org/10.1016/j.apenergy.2022.119532 · Cited by: 110
 
 - **The Palgrave Handbook of International Energy Economics**  
   Manfred Häfner, Giacomo Luciani — Springer eBooks — 2022  
@@ -583,7 +583,7 @@
 
 - **Satellite Data Applications for Sustainable Energy Transitions**  
   Morgan R. Edwards, Tracey Holloway, Robert Bradley Pierce, et al. — Frontiers in Sustainability — 2022  
-  DOI: https://doi.org/10.3389/frsus.2022.910924 · Cited by: 37
+  DOI: https://doi.org/10.3389/frsus.2022.910924 · Cited by: 38
 
 - **Comparing adoption determinants of solar home systems, LPG and electric cooking for holistic energy services in Sub-Saharan Africa**  
   Vivien Kizilcec, Tash Perros, Iwona Bisaga, et al. — Environmental Research Communications — 2022  
@@ -759,7 +759,7 @@
 
 - **A policy perspective for an integrated regional power pool within the Africa Continental Free Trade Area**  
   Babatunde Odetayo, Michael P. Walsh — Energy Policy — 2021  
-  DOI: https://doi.org/10.1016/j.enpol.2021.112436 · Cited by: 26
+  DOI: https://doi.org/10.1016/j.enpol.2021.112436 · Cited by: 27
 
 - **Enhancing energy models with geo-spatial data for the analysis of future electrification pathways: The case of Tanzania**  
   Matteo Vincenzo Rocco, Elena Fumagalli, Chiara Vigone, et al. — Energy Strategy Reviews — 2021  
@@ -874,10 +874,6 @@
   Manuel Enrique Salas Salazar, Camilo Ramírez, Francesco Fuso Nerini — Zenodo (CERN European Organization for Nuclear Research) — 2026  
   DOI: https://doi.org/10.5281/zenodo.18311260 · Cited by: 0
 
-- **Potential assessment of rooftop photovoltaic in global cities considering economic feasibility**  
-  Yukan Jin, Yihua Hu, Tingting He, et al. — npj Clean Energy — 2026  
-  DOI: https://doi.org/10.1038/s44406-026-00050-8 · Cited by: 0
-
 - **Peeling off the layers: A geospatial modeling framework for ex-ante assessment of electrification subsidy schemes uncovers their inefficiencies and implications for equitable rural electrification in Sierra Leone**  
   Lefu Maqelepo, Jay Taneja, Nathan Williams — The Electricity Journal — 2026  
   DOI: https://doi.org/10.1016/j.tej.2026.107570 · Cited by: 0
@@ -889,10 +885,6 @@
 - **Pathways to Universal Energy Access in Northern Brazil: Modeling with OnSSET**  
   Allan Guilherme Lima Pena — Zenodo (CERN European Organization for Nuclear Research) — 2026  
   DOI: https://doi.org/10.5281/zenodo.20332279 · Cited by: 0
-
-- **Optimization and Expansion of Energy Supply in the Electricity Sector of the Democratic Republic of Congo**  
-  Antoine NGABO BAHIZIRE — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18501624 · Cited by: 0
 
 - **OnSSET Badge Concept Note 2026**  
   Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
@@ -922,6 +914,10 @@
   Giacomo Falchetta — Research for development — 2026  
   DOI: https://doi.org/10.1007/978-3-032-32371-2_10 · Cited by: 0
 
+- **Mapping Priority Areas for Electrification to Support Agriculture Growth and Food Security**  
+  Mwewa Chilambe — Zenodo (CERN European Organization for Nuclear Research) — 2026  
+  DOI: https://doi.org/10.5281/zenodo.18495299 · Cited by: 0
+
 - **MALAWI'S GEOSPATIAL MODELLING FOR ELECTRIFICATION PLANNING USING ONSSET**  
   Peter Mbisah — Zenodo (CERN European Organization for Nuclear Research) — 2026  
   DOI: https://doi.org/10.5281/zenodo.21509579 · Cited by: 0
@@ -940,11 +936,11 @@
 
 - **Least-cost technology analisis for electricity Access in Ecuador**  
   Dennis Copara — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.20334058 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.20333628 · Cited by: 0
 
 - **Least-cost technology analisis for electricity Access in Ecuador**  
   Dennis Copara — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.20333628 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.20334058 · Cited by: 0
 
 - **Least-Cost Electrification Study for Bangladesh Using Geospatial Modelling (OnSSET)**  
   Raihan Mahmud Chowdhury, Saikot Mahmud — Zenodo (CERN European Organization for Nuclear Research) — 2026  
@@ -1040,11 +1036,11 @@
 
 - **GEOSPATIAL ELECTRIFICATION MODELLING FOR ZAMBIA USING ONSSET**  
   Hassan Phiri — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.21517053 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.21499732 · Cited by: 0
 
 - **GEOSPATIAL ELECTRIFICATION MODELLING FOR ZAMBIA USING ONSSET**  
   Hassan Phiri — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.21499732 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.21517053 · Cited by: 0
 
 - **From energy model outputs to policy uptake: political economy-informed energy system modelling in developing countries**  
   Phemelo Tamasiga, Benard Musekese Wabukala, Bright Mutuma Gitari, et al. — Renewable and Sustainable Energy Transition — 2026  
@@ -1256,7 +1252,7 @@
 
 - **The impacts of incentive policies on improving private investment for rural electrification in Nigeria – A geospatial study**  
   Munir Husein, Magda Moner‐Girona, Giacomo Falchetta, et al. — Heliyon — 2024  
-  DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 25
+  DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 26
 
 - **Leapfrogging the darkness: contextualising the meaning of energy transitions for African countries**  
   Sebastian Hendrik Sterl, Rebekah G. Shirley, Mary Githinji, et al. — Progress in Energy — 2024  
@@ -1293,4 +1289,8 @@
 - **A High-Resolution Analysis of Electricity Demand for Informed Electrification Planning**  
   Adugnaw Lake Temesgen, Basilio Zeloso S. Tamele, Erik O. Ahlgren — IEEE PES/IAS PowerAfrica Conference (PowerAfrica) — 2024  
   DOI: https://doi.org/10.1109/powerafrica61624.2024.10759429 · Cited by: 4
+
+- **A Review of Energy Demands and its’ Implication on Climate Change in Africa**  
+  Godsday Idanegbe Usiabulu, Peter Sydney Aprioku, Ogechi Okoye, et al. — Journal of Engineering Research and Reports — 2024  
+  DOI: https://doi.org/10.9734/jerr/2024/v26i11066 · Cited by: 2
 
