@@ -189,25 +189,25 @@
   Bachirou Djibo Boubé, Ramchandra Bhandari, Moussa Mounkaila Saley, et al. — Energy Reports — 2025  
   DOI: https://doi.org/10.1016/j.egyr.2025.01.032 · Cited by: 21
 
+- **Power system expansion and renewable integration for drought-resilient electrification in Zambia**  
+  Anas Abuzayed, Albert Chitandula, Kumbuso Joshua Nyoni, et al. — Energy Policy — 2025  
+  DOI: https://doi.org/10.1016/j.enpol.2025.114786 · Cited by: 14
+
 - **GIS-based assessment of economically feasible off-grid mini-grids in Ethiopia**  
   Adugnaw Lake Temesgen, Getachew Bekele — Discover Energy — 2025  
   DOI: https://doi.org/10.1007/s43937-025-00073-9 · Cited by: 14
-
-- **Power system expansion and renewable integration for drought-resilient electrification in Zambia**  
-  Anas Abuzayed, Albert Chitandula, Kumbuso Joshua Nyoni, et al. — Energy Policy — 2025  
-  DOI: https://doi.org/10.1016/j.enpol.2025.114786 · Cited by: 13
 
 - **The pivotal role of open source knowledge transfer to achieve universal energy access**  
   Sanli Faez, Vivien Barnier, Dimitrios Mentis — iScience — 2025  
   DOI: https://doi.org/10.1016/j.isci.2025.112093 · Cited by: 10
 
+- **Techno-Economic Comparison of Microgrids and Traditional Grid Expansion: A Case Study of Myanmar**  
+  Thet Thet Oo, Kang-wook Cho, Soojin Park — Energies — 2025  
+  DOI: https://doi.org/10.3390/en18184988 · Cited by: 10
+
 - **A geospatial perspective on electrification strategy in urbanizing Africa**  
   Jessica Kersey, Samuel B. Miles, Vivek Sakhrani, et al. — Applied Geography — 2025  
   DOI: https://doi.org/10.1016/j.apgeog.2025.103647 · Cited by: 10
-
-- **Techno-Economic Comparison of Microgrids and Traditional Grid Expansion: A Case Study of Myanmar**  
-  Thet Thet Oo, Kang-wook Cho, Soojin Park — Energies — 2025  
-  DOI: https://doi.org/10.3390/en18184988 · Cited by: 9
 
 - **The Striking Impact of Natural Hazard Risk on Global Green Hydrogen Cost**  
   Maximilian Stargardt, Justus Hugenberg, Winkler, Christoph, et al. — RePEc: Research Papers in Economics — 2025  
@@ -335,7 +335,7 @@
 
 - **Lost in the dark: A survey of energy poverty from space**  
   Brian Min, Zachary P. O’Keeffe, Babatunde Abidoye, et al. — Joule — 2024  
-  DOI: https://doi.org/10.1016/j.joule.2024.05.001 · Cited by: 88
+  DOI: https://doi.org/10.1016/j.joule.2024.05.001 · Cited by: 89
 
 - **Role of AI and IoT in Advancing Renewable Energy Use in Agriculture**  
   Mangirdas Morkūnas, Yufei Wang, Jinzhao Wei — Energies — 2024  
@@ -401,13 +401,13 @@
   Giacomo Falchetta, Adriano Vinca, André Troost, et al. — Environmental Development — 2024  
   DOI: https://doi.org/10.1016/j.envdev.2024.101098 · Cited by: 10
 
+- **Renewable energy planning in Africa: robustness of mean and extreme multi-model climate change patterns in solar PV and wind energy potentials**  
+  Morten Andreas Dahl Larsen, Jean Bournhonesque, Wim Thiery, et al. — Environmental Research Communications — 2024  
+  DOI: https://doi.org/10.1088/2515-7620/ad17d4 · Cited by: 10
+
 - **IntiGIS-Local: A Geospatial Approach to Assessing Rural Electrification Alternatives for Sustainable Socio-Economic Development in Isolated Communities—A Case Study of Guasasa, Cuba**  
   Javier Domínguez, Carlo Bellini, Luis Arribas, et al. — Energies — 2024  
   DOI: https://doi.org/10.3390/en17153835 · Cited by: 10
-
-- **Renewable energy planning in Africa: robustness of mean and extreme multi-model climate change patterns in solar PV and wind energy potentials**  
-  Morten Andreas Dahl Larsen, Jean Bournhonesque, Wim Thiery, et al. — Environmental Research Communications — 2024  
-  DOI: https://doi.org/10.1088/2515-7620/ad17d4 · Cited by: 9
 
 - **The GISEle Framework: Innovations in Rural Electrification Planning**  
   Corrado Maria Caminiti, Aleksandar Dimovski, Darlain Irenee Edeme, et al. — IEEE Canada International Humanitarian Technology Conference — 2024  
@@ -575,7 +575,7 @@
 
 - **Geospatial multi-criteria analysis for identifying optimum wind and solar sites in Africa: Towards effective power sector decarbonization**  
   Jay Rovisham Singh Doorga, Jim  William Hall, Nick Eyre — Renewable and Sustainable Energy Reviews — 2022  
-  DOI: https://doi.org/10.1016/j.rser.2022.112107 · Cited by: 78
+  DOI: https://doi.org/10.1016/j.rser.2022.112107 · Cited by: 79
 
 - **Digitalization in decarbonizing electricity systems – Phenomena, regional aspects, stakeholders, use cases, challenges and policy options**  
   Fabian Heymann, Tatjana Milojevic, Andrei Covatariu, et al. — Energy — 2022  
@@ -703,7 +703,7 @@
 
 - **A model of energy poverty and access: Estimating household electricity demand and appliance ownership**  
   Miguel Poblete-Cazenave, Shonali Pachauri — Energy Economics — 2021  
-  DOI: https://doi.org/10.1016/j.eneco.2021.105266 · Cited by: 102
+  DOI: https://doi.org/10.1016/j.eneco.2021.105266 · Cited by: 103
 
 - **Rural electrification: An overview of optimization methods**  
   Beste Akbaş, Ayse Selin Kocaman, Destenie S. Nock, et al. — Renewable and Sustainable Energy Reviews — 2021  
@@ -753,13 +753,13 @@
   Babak Khavari, Alexandros Korkovelos, Andreas Sahlberg, et al. — Scientific Data — 2021  
   DOI: https://doi.org/10.1038/s41597-021-00897-9 · Cited by: 39
 
+- **Hydropower potential assessment using spatial technology and hydrological modelling in Nigeria river basin**  
+  Olatubosun Fasipe, Osadolor Christopher Izinyon, Jacob Odeh Ehiorobo — Renewable Energy — 2021  
+  DOI: https://doi.org/10.1016/j.renene.2021.06.133 · Cited by: 31
+
 - **Energy access investment, agricultural profitability, and rural development: time for an integrated approach**  
   Giacomo Falchetta — Environmental Research Infrastructure and Sustainability — 2021  
   DOI: https://doi.org/10.1088/2634-4505/ac3017 · Cited by: 31
-
-- **Hydropower potential assessment using spatial technology and hydrological modelling in Nigeria river basin**  
-  Olatubosun Fasipe, Osadolor Christopher Izinyon, Jacob Odeh Ehiorobo — Renewable Energy — 2021  
-  DOI: https://doi.org/10.1016/j.renene.2021.06.133 · Cited by: 30
 
 - **A scenario discovery approach to least-cost electrification modelling in Burkina Faso**  
   Andreas Sahlberg, Babak Khavari, Alexandros Korkovelos, et al. — Energy Strategy Reviews — 2021  
@@ -1214,6 +1214,10 @@
   Naomi Tan, Ioannis Vrochidis, Hannah Luscombe, et al. — Energy Strategy Reviews — 2025  
   DOI: https://doi.org/10.1016/j.esr.2025.101981 · Cited by: 3
 
+- **Heuristic Search and Constraint Verification for Value-Centric Electrification Planning**  
+  William Berglund, Andreas Brännström — Lecture notes in computer science — 2025  
+  DOI: https://doi.org/10.1007/978-3-032-11108-1_1 · Cited by: 2
+
 - **Applying soft-link and geospatial methods for optimal hybrid microgrids and electric network designs: A case study on rural Mozambique settings**  
   Berino Francisco Silinto, Darlain Irenee Edeme, Silvia Corigliano, et al. — Energy Sustainable Development/Energy for sustainable development — 2025  
   DOI: https://doi.org/10.1016/j.esd.2025.101790 · Cited by: 2
@@ -1289,8 +1293,4 @@
 - **The role of agriculture for achieving renewable energy-centered sustainable development objectives in rural Africa**  
   Giacomo Falchetta, Adriano Vinca, André Troost, et al. — Environmental Development — 2024  
   DOI: https://doi.org/10.1016/j.envdev.2024.101098 · Cited by: 10
-
-- **IntiGIS-Local: A Geospatial Approach to Assessing Rural Electrification Alternatives for Sustainable Socio-Economic Development in Isolated Communities—A Case Study of Guasasa, Cuba**  
-  Javier Domínguez, Carlo Bellini, Luis Arribas, et al. — Energies — 2024  
-  DOI: https://doi.org/10.3390/en17153835 · Cited by: 10
 
