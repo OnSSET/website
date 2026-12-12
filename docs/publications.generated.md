@@ -17,6 +17,10 @@
   Joseph Mpeera Ntayi, Sylvia Manjeri Aarakit, Herbert Murungi, et al. — Energy Research & Social Science — 2026  
   DOI: https://doi.org/10.1016/j.erss.2026.104540 · Cited by: 4
 
+- **Responsible Artificial Intelligence for Earth observation: human rights and the EU AI act**  
+  Caroline Margaux Gevaert, Sanja Šćepanović, Nadia Bernaz, et al. — AI and Ethics — 2026  
+  DOI: https://doi.org/10.1007/s43681-026-01149-5 · Cited by: 3
+
 - **Attention to detail: exploring effects of model resolution and complexity in geospatial electrification modelling**  
   Andreas Sahlberg, Alexandros Korkovelos, Christian Kabongo, et al. — Discover Energy — 2026  
   DOI: https://doi.org/10.1007/s43937-025-00117-0 · Cited by: 3
@@ -48,10 +52,6 @@
 - **Scenarios for universal electricity access with spatial changes in urbanisation: The case of Kenya**  
   Cynthia Omondi, Francis Njoka, Francesco Tonini, et al. — Energy Strategy Reviews — 2026  
   DOI: https://doi.org/10.1016/j.esr.2025.102015 · Cited by: 1
-
-- **Responsible Artificial Intelligence for Earth observation: human rights and the EU AI act**  
-  Caroline Margaux Gevaert, Sanja Šćepanović, Nadia Bernaz, et al. — AI and Ethics — 2026  
-  DOI: https://doi.org/10.1007/s43681-026-01149-5 · Cited by: 1
 
 - **Progress to 2030: Uganda’s off-grid electrification lessons for data-driven regulation across Sub-Saharan Africa**  
   Job Mutyaba, Isa Kabenge, Simon Kizito, et al. — Environmental Research Communications — 2026  
@@ -154,7 +154,7 @@
   DOI: https://doi.org/10.1016/j.rset.2026.100179 · Cited by: 0
 
 - **Comparative techno-economic analysis of hybrid mini-grid configurations for rural electrification in arid Sub-Saharan Africa: A case study of Xuddur, Somalia**  
-  Abdirahman Adam Ibrahim, Mostafa M. Hasaneen, Mohammed A. Ebaid, et al. — Energy 360. — 2026  
+  Abdirahman Adam Ibrahim, Mostafa M. Hasaneen, Mohammed A. Ebaid, et al. — Energy 360 — 2026  
   DOI: https://doi.org/10.1016/j.energ.2026.100090 · Cited by: 0
 
 - **Climate hazard screening in energy access planning for sub-Saharan Africa**  
@@ -187,7 +187,7 @@
 
 - **Urban Energy Transitions: A Systematic Review**  
   Or Yatzkan, Reuven Cohen, Eyal Yaniv, et al. — Land — 2025  
-  DOI: https://doi.org/10.3390/land14030566 · Cited by: 35
+  DOI: https://doi.org/10.3390/land14030566 · Cited by: 36
 
 - **Off-grid PV systems modelling and optimisation for rural communities - leveraging understandability and interpretability of modelling tools**  
   Rundong Liao, Massimiliano Manfren, Benedetto Nastasi — Energy — 2025  
@@ -265,6 +265,10 @@
   Katundu Imasiku, Gregory Ireland, Alison Hughes — Journal of Sustainable Development of Energy Water and Environment Systems — 2025  
   DOI: https://doi.org/10.13044/j.sdewes.d13.0549 · Cited by: 4
 
+- **Long-term spatially explicit electricity demand scenarios for rural electrification: The case of Ethiopia**  
+  Adugnaw Lake Temesgen, Yibeltal T. Wassie, Getachew Bekele, et al. — Energy Strategy Reviews — 2025  
+  DOI: https://doi.org/10.1016/j.esr.2025.101931 · Cited by: 4
+
 - **An integrated regulatory–financial proposal for universal electrification in Uganda beyond the Umeme concession**  
   Santos José Díaz-Pastor, José Ignacio Pérez Arriaga — Energy Economics — 2025  
   DOI: https://doi.org/10.1016/j.eneco.2025.109033 · Cited by: 4
@@ -272,10 +276,6 @@
 - **An empirical assessment of community energy injustice in Makueni, Kenya**  
   Sarah Anyango Odera, Jiska de Groot, Debbie Sparks, et al. — Environmental Research Energy — 2025  
   DOI: https://doi.org/10.1088/2753-3751/ae123c · Cited by: 4
-
-- **Long-term spatially explicit electricity demand scenarios for rural electrification: The case of Ethiopia**  
-  Adugnaw Lake Temesgen, Yibeltal T. Wassie, Getachew Bekele, et al. — Energy Strategy Reviews — 2025  
-  DOI: https://doi.org/10.1016/j.esr.2025.101931 · Cited by: 3
 
 - **Mapping the Future Geoinformatics at the Crossroads of Sustainable Climate Change Resilience**  
   Md. Faruq Hasan, Susmita Sarmin, Atia Shahin, et al. — Advances in environmental engineering and green technologies book series — 2025  
@@ -367,7 +367,7 @@
 
 - **African continent: Rich land of minerals and energy sources**  
   Anwaar O. Ali, Asmaa S. Morshedy, Adel A. El–Zahhar, et al. — Inorganic Chemistry Communications — 2024  
-  DOI: https://doi.org/10.1016/j.inoche.2024.113123 · Cited by: 22
+  DOI: https://doi.org/10.1016/j.inoche.2024.113123 · Cited by: 23
 
 - **The potential of electric agriculture and mobility for the least-cost rural electrification strategy in Sub-Saharan Africa**  
   Korbinian Götz, Philipp Rosner, Irénée Froissart, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
@@ -381,13 +381,13 @@
   Inês S. Campos, Marius Støylen Korsnes, Nicola Labanca, et al. — Renewable and Sustainable Energy Reviews — 2024  
   DOI: https://doi.org/10.1016/j.rser.2024.114410 · Cited by: 20
 
+- **Assessing the impacts of irrigation loads and capital subsidies on minigrids: A case study of Kenya**  
+  Fhazhil Wamalwa, Reagan Wafula, Charles Kagiri — Renewable energy focus — 2024  
+  DOI: https://doi.org/10.1016/j.ref.2024.100675 · Cited by: 20
+
 - **Leapfrogging the darkness: contextualising the meaning of energy transitions for African countries**  
   Sebastian Hendrik Sterl, Rebekah G. Shirley, Mary Githinji, et al. — Progress in Energy — 2024  
   DOI: https://doi.org/10.1088/2516-1083/ad31b7 · Cited by: 19
-
-- **Assessing the impacts of irrigation loads and capital subsidies on minigrids: A case study of Kenya**  
-  Fhazhil Wamalwa, Reagan Wafula, Charles Kagiri — Renewable energy focus — 2024  
-  DOI: https://doi.org/10.1016/j.ref.2024.100675 · Cited by: 19
 
 - **GIS-facilitated procedure for optimal rural electrification planning: A case study in Naeder, Ethiopia**  
   Aleksandar Dimovski, Zahra Pezham, Mohammad Hossein Ahmadi, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
@@ -575,7 +575,7 @@
 
 - **Accounting for finance in electrification models for sub-Saharan Africa**  
   Churchill Agutu, Florian Egli, Nathaniel J. Williams, et al. — Nature Energy — 2022  
-  DOI: https://doi.org/10.1038/s41560-022-01041-6 · Cited by: 81
+  DOI: https://doi.org/10.1038/s41560-022-01041-6 · Cited by: 82
 
 - **Regional cooperation for mitigating energy poverty in Sub-Saharan Africa: A context-based approach through the tripartite lenses of access, sufficiency, and mobility**  
   Chukwuka G. Monyei, Kingsley O. Akpeji, Olamide Oladeji, et al. — Renewable and Sustainable Energy Reviews — 2022  
@@ -615,7 +615,7 @@
 
 - **Rural electrification subsidy estimation: a spatial model development and case study**  
   Lefu Maqelepo, Nathaniel J. Williams, Jay Taneja — Environmental Research Infrastructure and Sustainability — 2022  
-  DOI: https://doi.org/10.1088/2634-4505/ac9711 · Cited by: 29
+  DOI: https://doi.org/10.1088/2634-4505/ac9711 · Cited by: 30
 
 - **Multi-stage optimization of rural electrification planning at regional level considering multiple criteria. Case study in Nigeria**  
   Marc Juanpera, Laia Ferrer‐Martí, Rafael Pastor — Applied Energy — 2022  
@@ -723,11 +723,11 @@
 
 - **A critical review of literature on the nexus between central grid and off-grid solutions for expanding access to electricity in Sub-Saharan Africa and South Asia**  
   Subhes C. Bhattacharyya, Debajit Palit — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.110792 · Cited by: 92
+  DOI: https://doi.org/10.1016/j.rser.2021.110792 · Cited by: 94
 
 - **Mapping of affordability levels for photovoltaic-based electricity generation in the solar belt of sub-Saharan Africa, East Asia and South Asia**  
   Sandor Szabo, Irene Pinedo Pascua, Daniel Puig, et al. — Scientific Reports — 2021  
-  DOI: https://doi.org/10.1038/s41598-021-82638-x · Cited by: 80
+  DOI: https://doi.org/10.1038/s41598-021-82638-x · Cited by: 81
 
 - **Who is marginalized in energy justice? Amplifying community leader perspectives of energy transitions in Ghana**  
   Erin D. Baker, Destenie S. Nock, Todd Levin, et al. — Energy Research & Social Science — 2021  
@@ -735,7 +735,7 @@
 
 - **Influence of Electrification Pathways in the Electricity Sector of Ethiopia—Policy Implications Linking Spatial Electrification Analysis and Medium to Long-Term Energy Planning**  
   Ioannis Pappis, Andreas Sahlberg, Tewodros Walle Mekonnen, et al. — Energies — 2021  
-  DOI: https://doi.org/10.3390/en14041209 · Cited by: 58
+  DOI: https://doi.org/10.3390/en14041209 · Cited by: 59
 
 - **The role of residential air circulation and cooling demand for electrification planning: Implications of climate change in sub-Saharan Africa**  
   Giacomo Falchetta, Malcolm Mistry — Energy Economics — 2021  
@@ -759,7 +759,7 @@
 
 - **Population cluster data to assess the urban-rural split and electrification in Sub-Saharan Africa**  
   Babak Khavari, Alexandros Korkovelos, Andreas Sahlberg, et al. — Scientific Data — 2021  
-  DOI: https://doi.org/10.1038/s41597-021-00897-9 · Cited by: 40
+  DOI: https://doi.org/10.1038/s41597-021-00897-9 · Cited by: 41
 
 - **Hydropower potential assessment using spatial technology and hydrological modelling in Nigeria river basin**  
   Olatubosun A. Fasipe, Osadolor Christopher Izinyon, Jacob Odeh Ehiorobo — Renewable Energy — 2021  
@@ -1204,11 +1204,7 @@
 
 - **Long-term spatially explicit electricity demand scenarios for rural electrification: The case of Ethiopia**  
   Adugnaw Lake Temesgen, Yibeltal T. Wassie, Getachew Bekele, et al. — Energy Strategy Reviews — 2025  
-  DOI: https://doi.org/10.1016/j.esr.2025.101931 · Cited by: 3
-
-- **Heuristic Search and Constraint Verification for Value-Centric Electrification Planning**  
-  William Berglund, Andreas Brännström — Lecture notes in computer science — 2025  
-  DOI: https://doi.org/10.1007/978-3-032-11108-1_1 · Cited by: 2
+  DOI: https://doi.org/10.1016/j.esr.2025.101931 · Cited by: 4
 
 - **Applying soft-link and geospatial methods for optimal hybrid microgrids and electric network designs: A case study on rural Mozambique settings**  
   Berino Francisco Silinto, Darlain Irenee Edeme, Silvia Corigliano, et al. — Energy Sustainable Development/Energy for sustainable development — 2025  
@@ -1293,4 +1289,8 @@
 - **IntiGIS-Local: A Geospatial Approach to Assessing Rural Electrification Alternatives for Sustainable Socio-Economic Development in Isolated Communities—A Case Study of Guasasa, Cuba**  
   Javier Domínguez, Carlo Bellini, Luis Arribas, et al. — Energies — 2024  
   DOI: https://doi.org/10.3390/en17153835 · Cited by: 10
+
+- **Optimal Electrification Using Renewable Energies: Microgrid Installation Model with Combined Mixture k-Means Clustering Algorithm, Mixed Integer Linear Programming, and Onsset Method**  
+  Kabe Moyème, Yao Bokovi, Kwami Senam Sedzro, et al. — Energies — 2024  
+  DOI: https://doi.org/10.3390/en17123022 · Cited by: 8
 
