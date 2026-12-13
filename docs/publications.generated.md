@@ -233,6 +233,10 @@
   Salisu R. Isihak, Uduak S. Akpan, Subhes Bhattarcharyya — Energy Strategy Reviews — 2025  
   DOI: https://doi.org/10.1016/j.esr.2025.101807 · Cited by: 6
 
+- **Opportunities and challenges for monitoring maize production in sub-Saharan Africa: A comprehensive bibliometric analysis of remote sensing applications**  
+  Simbarashe Jombo, Mohamed A. M. Abd Elbasit, Chunhua Zhang, et al. — Scientific African — 2025  
+  DOI: https://doi.org/10.1016/j.sciaf.2025.e03027 · Cited by: 6
+
 - **Least-cost electrification pathways for Senegal by 2030: A nationwide analysis using open-source spatial electrification tool (OnSSET)**  
   Adama Sarr, Aldo Bischi, Umberto Desideri, et al. — Energy Nexus — 2025  
   DOI: https://doi.org/10.1016/j.nexus.2025.100621 · Cited by: 6
@@ -248,10 +252,6 @@
 - **The relative importance of uncertain parameters and structural formulation for electricity systems planning in Kenya and Benin**  
   Nandi Moksnes, Will Usher — iScience — 2025  
   DOI: https://doi.org/10.1016/j.isci.2025.111792 · Cited by: 5
-
-- **Opportunities and challenges for monitoring maize production in sub-Saharan Africa: A comprehensive bibliometric analysis of remote sensing applications**  
-  Simbarashe Jombo, Mohamed A. M. Abd Elbasit, Chunhua Zhang, et al. — Scientific African — 2025  
-  DOI: https://doi.org/10.1016/j.sciaf.2025.e03027 · Cited by: 5
 
 - **Digital Humanism: First Interdisciplinary Science and Research Conference, DIGHUM 2025, Vienna, Austria, November 20–21, 2025, Proceedings**  
   Ludger Hagedorn, Ute Schmid, Susan J. Winter, et al. — Lecture notes in computer science — 2025  
@@ -351,7 +351,7 @@
 
 - **MESSAGEix-GLOBIOM nexus module: integrating water sector and climate impacts**  
   Muhammad Awais, Adriano Vinca, Edward A. Byers, et al. — Geoscientific model development — 2024  
-  DOI: https://doi.org/10.5194/gmd-17-2447-2024 · Cited by: 49
+  DOI: https://doi.org/10.5194/gmd-17-2447-2024 · Cited by: 50
 
 - **Electrification Planning for Off-Grid Communities in Sub-Saharan Africa: Advancing Energy Access**  
   Bertha Lwakatare, Priyanka Vyavahare, Kedar Mehta, et al. — Energies — 2024  
@@ -571,7 +571,7 @@
 
 - **Harnessing finance for a new era of decentralised electricity access: A review of private investment patterns and emerging business models**  
   Giacomo Falchetta, Bruno Michoud, Manfred Häfner, et al. — Energy Research & Social Science — 2022  
-  DOI: https://doi.org/10.1016/j.erss.2022.102587 · Cited by: 95
+  DOI: https://doi.org/10.1016/j.erss.2022.102587 · Cited by: 96
 
 - **Accounting for finance in electrification models for sub-Saharan Africa**  
   Churchill Agutu, Florian Egli, Nathaniel J. Williams, et al. — Nature Energy — 2022  
@@ -583,7 +583,7 @@
 
 - **Geospatial multi-criteria analysis for identifying optimum wind and solar sites in Africa: Towards effective power sector decarbonization**  
   Jay Rovisham Singh Doorga, Jim William Hall, Nick Eyre — Renewable and Sustainable Energy Reviews — 2022  
-  DOI: https://doi.org/10.1016/j.rser.2022.112107 · Cited by: 78
+  DOI: https://doi.org/10.1016/j.rser.2022.112107 · Cited by: 79
 
 - **Digitalization in decarbonizing electricity systems – Phenomena, regional aspects, stakeholders, use cases, challenges and policy options**  
   Fabian Heymann, Tatjana Milojevic, Andrei Covatariu, et al. — Energy — 2022  
@@ -1038,6 +1038,10 @@
   Hassan Phiri — Zenodo (CERN European Organization for Nuclear Research) — 2026  
   DOI: https://doi.org/10.5281/zenodo.21517053 · Cited by: 0
 
+- **Geo-X: Generalised geospatial software for production of green commodities**  
+  Miguel Sánchez-López, Samiyha Naqvi, Alycia Leonard, et al. — SoftwareX — 2026  
+  DOI: https://doi.org/10.1016/j.softx.2026.102712 · Cited by: 0
+
 - **From energy model outputs to policy uptake: political economy-informed energy system modelling in developing countries**  
   Phemelo Tamasiga, Benard Musekese Wabukala, Bright Mutuma Gitari, et al. — Renewable and Sustainable Energy Transition — 2026  
   DOI: https://doi.org/10.1016/j.rset.2026.100172 · Cited by: 0
@@ -1112,11 +1116,11 @@
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
 
 - **Credible energy-system modeling in African contexts: A structured review and cross-case synthesis**  
   Dimitri Pinel, Kanchi Gashaw, Cheikh M F Kébé, et al. — Environmental Research Energy — 2026  
@@ -1289,8 +1293,4 @@
 - **IntiGIS-Local: A Geospatial Approach to Assessing Rural Electrification Alternatives for Sustainable Socio-Economic Development in Isolated Communities—A Case Study of Guasasa, Cuba**  
   Javier Domínguez, Carlo Bellini, Luis Arribas, et al. — Energies — 2024  
   DOI: https://doi.org/10.3390/en17153835 · Cited by: 10
-
-- **Optimal Electrification Using Renewable Energies: Microgrid Installation Model with Combined Mixture k-Means Clustering Algorithm, Mixed Integer Linear Programming, and Onsset Method**  
-  Kabe Moyème, Yao Bokovi, Kwami Senam Sedzro, et al. — Energies — 2024  
-  DOI: https://doi.org/10.3390/en17123022 · Cited by: 8
 
