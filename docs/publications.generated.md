@@ -191,7 +191,7 @@
 
 - **Off-grid PV systems modelling and optimisation for rural communities - leveraging understandability and interpretability of modelling tools**  
   Rundong Liao, Massimiliano Manfren, Benedetto Nastasi — Energy — 2025  
-  DOI: https://doi.org/10.1016/j.energy.2025.135948 · Cited by: 27
+  DOI: https://doi.org/10.1016/j.energy.2025.135948 · Cited by: 28
 
 - **Topic: Geospatial evaluation of solar potential for hydrogen production site suitability: GIS-MCDA approach for off-grid and utility or large-scale systems over Niger**  
   Bachirou Djibo Boubé, Ramchandra Bhandari, Moussa Mounkaila Saley, et al. — Energy Reports — 2025  
@@ -245,6 +245,10 @@
   Victhalia Zapata, Anteneh G. Dagnachew, Oreane Y. Edelenbosch, et al. — Scientific Reports — 2025  
   DOI: https://doi.org/10.1038/s41598-025-23857-4 · Cited by: 6
 
+- **Digital Humanism: First Interdisciplinary Science and Research Conference, DIGHUM 2025, Vienna, Austria, November 20–21, 2025, Proceedings**  
+  Ludger Hagedorn, Ute Schmid, Susan J. Winter, et al. — Lecture notes in computer science — 2025  
+  DOI: https://doi.org/10.1007/978-3-032-11108-1 · Cited by: 6
+
 - **Application of GIS in Sub-National Energy Planning in Kenya – Integrating Primary Data Into a Least-Cost Electrification Model Using OnSSET (Case Study of Narok County, Kenya)**  
   Douglas Ronoh, Mentis Mentis, Sarah Anyango Odera, et al. — 2025  
   DOI: https://doi.org/10.46830/wripn.23.00040 · Cited by: 6
@@ -252,10 +256,6 @@
 - **The relative importance of uncertain parameters and structural formulation for electricity systems planning in Kenya and Benin**  
   Nandi Moksnes, Will Usher — iScience — 2025  
   DOI: https://doi.org/10.1016/j.isci.2025.111792 · Cited by: 5
-
-- **Digital Humanism: First Interdisciplinary Science and Research Conference, DIGHUM 2025, Vienna, Austria, November 20–21, 2025, Proceedings**  
-  Ludger Hagedorn, Ute Schmid, Susan J. Winter, et al. — Lecture notes in computer science — 2025  
-  DOI: https://doi.org/10.1007/978-3-032-11108-1 · Cited by: 5
 
 - **A Framework for Optimizing Open Spatial Data in Urban Planning and Policy Applications**  
   Dimas Danar Dewa, Imam Buchori — Applied Spatial Analysis and Policy — 2025  
@@ -355,7 +355,7 @@
 
 - **Electrification Planning for Off-Grid Communities in Sub-Saharan Africa: Advancing Energy Access**  
   Bertha Lwakatare, Priyanka Vyavahare, Kedar Mehta, et al. — Energies — 2024  
-  DOI: https://doi.org/10.3390/en17235994 · Cited by: 38
+  DOI: https://doi.org/10.3390/en17235994 · Cited by: 39
 
 - **The impacts of incentive policies on improving private investment for rural electrification in Nigeria – A geospatial study**  
   Munir Husein, Magda Moner‐Girona, Giacomo Falchetta, et al. — Heliyon — 2024  
@@ -443,7 +443,7 @@
 
 - **A geospatial approach to understanding clean cooking challenges in sub-Saharan Africa**  
   Babak Khavari, Camilo Ramírez, Marc Jeuland, et al. — Nature Sustainability — 2023  
-  DOI: https://doi.org/10.1038/s41893-022-01039-8 · Cited by: 87
+  DOI: https://doi.org/10.1038/s41893-022-01039-8 · Cited by: 88
 
 - **GIS-based multicriteria decision analysis for spatial planning of solar photovoltaic power plants in Çanakkale province, Turkey**  
   Canan Kocabaldır, Mehmet Ali Yücel — Renewable Energy — 2023  
@@ -467,7 +467,7 @@
 
 - **Holistic MILP-based approach for rural electrification planning**  
   Aleksandar Dimovski, Silvia Corigliano, Darlain Irenee Edeme, et al. — Energy Strategy Reviews — 2023  
-  DOI: https://doi.org/10.1016/j.esr.2023.101171 · Cited by: 27
+  DOI: https://doi.org/10.1016/j.esr.2023.101171 · Cited by: 28
 
 - **Increasing spatial and temporal resolution in energy system optimisation model – The case of Kenya**  
   Nandi Moksnes, Mark Howells, Will Usher — Energy Strategy Reviews — 2023  
@@ -571,7 +571,7 @@
 
 - **Harnessing finance for a new era of decentralised electricity access: A review of private investment patterns and emerging business models**  
   Giacomo Falchetta, Bruno Michoud, Manfred Häfner, et al. — Energy Research & Social Science — 2022  
-  DOI: https://doi.org/10.1016/j.erss.2022.102587 · Cited by: 96
+  DOI: https://doi.org/10.1016/j.erss.2022.102587 · Cited by: 97
 
 - **Accounting for finance in electrification models for sub-Saharan Africa**  
   Churchill Agutu, Florian Egli, Nathaniel J. Williams, et al. — Nature Energy — 2022  
@@ -587,7 +587,7 @@
 
 - **Digitalization in decarbonizing electricity systems – Phenomena, regional aspects, stakeholders, use cases, challenges and policy options**  
   Fabian Heymann, Tatjana Milojevic, Andrei Covatariu, et al. — Energy — 2022  
-  DOI: https://doi.org/10.1016/j.energy.2022.125521 · Cited by: 76
+  DOI: https://doi.org/10.1016/j.energy.2022.125521 · Cited by: 77
 
 - **A renewable energy-centred research agenda for planning and financing Nexus development objectives in rural sub-Saharan Africa**  
   Giacomo Falchetta, Adedoyin Adeleke, Mohammed Awais, et al. — Energy Strategy Reviews — 2022  
@@ -623,11 +623,11 @@
 
 - **A Rising Role for Decentralized Solar Minigrids in Integrated Rural Electrification Planning? Large-Scale, Least-Cost, and Customer-Wise Design of Grid and Off-Grid Supply Systems in Uganda**  
   Andrés González-García, Pedro Ciller, Stephen Lee, et al. — Energies — 2022  
-  DOI: https://doi.org/10.3390/en15134517 · Cited by: 25
+  DOI: https://doi.org/10.3390/en15134517 · Cited by: 26
 
 - **Strategic low-cost energy investment opportunities and challenges towards achieving universal electricity access (SDG7) in forty-eight African nations**  
   Ioannis Pappis — Environmental Research Infrastructure and Sustainability — 2022  
-  DOI: https://doi.org/10.1088/2634-4505/ac7900 · Cited by: 23
+  DOI: https://doi.org/10.1088/2634-4505/ac7900 · Cited by: 24
 
 - **Solar model for Rural Communities: Analysis of Impact of a Grid-Connected Photovoltaic System in the Brazilian semi-arid region**  
   Wesly Jean, Antonio Cesar Pinho Brasil Junior — Journal of Sustainable Development of Energy Water and Environment Systems — 2022  
@@ -715,15 +715,15 @@
 
 - **Rural electrification: An overview of optimization methods**  
   Beste Akbaş, Ayse Selin Kocaman, Destenie S. Nock, et al. — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.111935 · Cited by: 101
+  DOI: https://doi.org/10.1016/j.rser.2021.111935 · Cited by: 102
 
 - **The role of regulatory, market and governance risk for electricity access investment in sub-Saharan Africa**  
   Giacomo Falchetta, Anteneh G. Dagnachew, Andries F. Hof, et al. — Energy Sustainable Development/Energy for sustainable development — 2021  
-  DOI: https://doi.org/10.1016/j.esd.2021.04.002 · Cited by: 99
+  DOI: https://doi.org/10.1016/j.esd.2021.04.002 · Cited by: 100
 
 - **A critical review of literature on the nexus between central grid and off-grid solutions for expanding access to electricity in Sub-Saharan Africa and South Asia**  
   Subhes C. Bhattacharyya, Debajit Palit — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.110792 · Cited by: 94
+  DOI: https://doi.org/10.1016/j.rser.2021.110792 · Cited by: 95
 
 - **Mapping of affordability levels for photovoltaic-based electricity generation in the solar belt of sub-Saharan Africa, East Asia and South Asia**  
   Sandor Szabo, Irene Pinedo Pascua, Daniel Puig, et al. — Scientific Reports — 2021  
@@ -737,13 +737,13 @@
   Ioannis Pappis, Andreas Sahlberg, Tewodros Walle Mekonnen, et al. — Energies — 2021  
   DOI: https://doi.org/10.3390/en14041209 · Cited by: 59
 
+- **Demonstration of the integrated rural energy planning framework for sustainable energy development in low-income countries: Case studies of rural communities in Nigeria**  
+  Blessing Ugwoke, S. Sulemanu, Stefano Paolo Corgnati, et al. — Renewable and Sustainable Energy Reviews — 2021  
+  DOI: https://doi.org/10.1016/j.rser.2021.110983 · Cited by: 58
+
 - **The role of residential air circulation and cooling demand for electrification planning: Implications of climate change in sub-Saharan Africa**  
   Giacomo Falchetta, Malcolm Mistry — Energy Economics — 2021  
   DOI: https://doi.org/10.1016/j.eneco.2021.105307 · Cited by: 57
-
-- **Demonstration of the integrated rural energy planning framework for sustainable energy development in low-income countries: Case studies of rural communities in Nigeria**  
-  Blessing Ugwoke, S. Sulemanu, Stefano Paolo Corgnati, et al. — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.110983 · Cited by: 57
 
 - **Rural electrification planning based on graph theory and geospatial data: A realistic topology oriented approach**  
   Vinicius Gadelha, Silvia Corigliano, Aleksandar Dimovski, et al. — Sustainable Energy Grids and Networks — 2021  
@@ -795,7 +795,7 @@
 
 - **PyPSA meets Africa: Developing an open source electricity network model of the African continent**  
   Desen Kırlı, Johannes S. Hampp, Koen van Greevenbroek, et al. — IEEE AFRICON — 2021  
-  DOI: https://doi.org/10.1109/africon51333.2021.9570911 · Cited by: 21
+  DOI: https://doi.org/10.1109/africon51333.2021.9570911 · Cited by: 22
 
 - **Potential Climate Change Risks to Meeting Zimbabwe’s NDC Goals and How to Become Resilient**  
   Mark Howells, Brent B. Boehlert, Pablo C. Benítez — Energies — 2021  
@@ -1116,11 +1116,11 @@
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
 
 - **Credible energy-system modeling in African contexts: A structured review and cross-case synthesis**  
   Dimitri Pinel, Kanchi Gashaw, Cheikh M F Kébé, et al. — Environmental Research Energy — 2026  
