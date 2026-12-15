@@ -149,7 +149,7 @@
   Emanuela Colombo, Riccardo Mereu, Nicolò Stevanato — Research for development — 2026  
   DOI: https://doi.org/10.1007/978-3-032-32371-2 · Cited by: 0
 
-- **Comparing Optimization and Agent-Based Models for Climate-Aligned Power Planning in the Democratic Republic of the Congo**  
+- **Comparing optimization and agent-based models for climate-aligned power planning in the Democratic Republic of the Congo**  
   P.M. Koshikwinja, Marco Cavana, Pierluigi Leone — Renewable and Sustainable Energy Transition — 2026  
   DOI: https://doi.org/10.1016/j.rset.2026.100179 · Cited by: 0
 
@@ -253,13 +253,13 @@
   Douglas Ronoh, Mentis Mentis, Sarah Anyango Odera, et al. — 2025  
   DOI: https://doi.org/10.46830/wripn.23.00040 · Cited by: 6
 
+- **A Framework for Optimizing Open Spatial Data in Urban Planning and Policy Applications**  
+  Dimas Danar Dewa, Imam Buchori — Applied Spatial Analysis and Policy — 2025  
+  DOI: https://doi.org/10.1007/s12061-025-09746-3 · Cited by: 6
+
 - **The relative importance of uncertain parameters and structural formulation for electricity systems planning in Kenya and Benin**  
   Nandi Moksnes, Will Usher — iScience — 2025  
   DOI: https://doi.org/10.1016/j.isci.2025.111792 · Cited by: 5
-
-- **A Framework for Optimizing Open Spatial Data in Urban Planning and Policy Applications**  
-  Dimas Danar Dewa, Imam Buchori — Applied Spatial Analysis and Policy — 2025  
-  DOI: https://doi.org/10.1007/s12061-025-09746-3 · Cited by: 5
 
 - **Optimizing Spatial Input Data for Techno-Economic Modeling of Least-Cost Electrification Pathways in Zambia**  
   Katundu Imasiku, Gregory Ireland, Alison Hughes — Journal of Sustainable Development of Energy Water and Environment Systems — 2025  
@@ -1116,11 +1116,11 @@
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
 
 - **Credible energy-system modeling in African contexts: A structured review and cross-case synthesis**  
   Dimitri Pinel, Kanchi Gashaw, Cheikh M F Kébé, et al. — Environmental Research Energy — 2026  
