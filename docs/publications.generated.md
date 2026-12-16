@@ -343,7 +343,7 @@
 
 - **Lost in the dark: A survey of energy poverty from space**  
   Brian Min, Zachary P. O’Keeffe, Babatunde Abidoye, et al. — Joule — 2024  
-  DOI: https://doi.org/10.1016/j.joule.2024.05.001 · Cited by: 89
+  DOI: https://doi.org/10.1016/j.joule.2024.05.001 · Cited by: 90
 
 - **Role of AI and IoT in Advancing Renewable Energy Use in Agriculture**  
   Mangirdas Morkūnas, Yufei Wang, Jinzhao Wei — Energies — 2024  
@@ -363,7 +363,7 @@
 
 - **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
   Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
-  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 24
+  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 25
 
 - **African continent: Rich land of minerals and energy sources**  
   Anwaar O. Ali, Asmaa S. Morshedy, Adel A. El–Zahhar, et al. — Inorganic Chemistry Communications — 2024  
@@ -395,7 +395,7 @@
 
 - **Comprehensive energy solution planning (CESP) framework: an evidence-based approach for sustainable energy access projects in developing countries**  
   Emanuela Colombo, Giacomo Crevani, Nicolò Stevanato, et al. — Environmental Research Letters — 2024  
-  DOI: https://doi.org/10.1088/1748-9326/ad41ef · Cited by: 16
+  DOI: https://doi.org/10.1088/1748-9326/ad41ef · Cited by: 17
 
 - **Analyzing grid extension suitability: A case study of Ethiopia using OnSSET**  
   Adugnaw Lake Temesgen, Yibeltal T. Wassie, Erik O. Ahlgren — Energy Strategy Reviews — 2024  
@@ -605,13 +605,13 @@
   Morgan R. Edwards, Tracey Holloway, Robert Bradley Pierce, et al. — Frontiers in Sustainability — 2022  
   DOI: https://doi.org/10.3389/frsus.2022.910924 · Cited by: 37
 
+- **Comparing adoption determinants of solar home systems, LPG and electric cooking for holistic energy services in Sub-Saharan Africa**  
+  Vivien Kizilcec, Tash Perros, Iwona Bisaga, et al. — Environmental Research Communications — 2022  
+  DOI: https://doi.org/10.1088/2515-7620/ac7f23 · Cited by: 35
+
 - **Achieving universal electricity access in line with SDG7 using GIS-based Model: An application of OnSSET for rural electrification planning in Nigeria**  
   Salisu R. Isihak — Energy Strategy Reviews — 2022  
   DOI: https://doi.org/10.1016/j.esr.2022.101021 · Cited by: 35
-
-- **Comparing adoption determinants of solar home systems, LPG and electric cooking for holistic energy services in Sub-Saharan Africa**  
-  Vivien Kizilcec, Tash Perros, Iwona Bisaga, et al. — Environmental Research Communications — 2022  
-  DOI: https://doi.org/10.1088/2515-7620/ac7f23 · Cited by: 34
 
 - **Rural electrification subsidy estimation: a spatial model development and case study**  
   Lefu Maqelepo, Nathaniel J. Williams, Jay Taneja — Environmental Research Infrastructure and Sustainability — 2022  
@@ -707,7 +707,7 @@
 
 - **Grid versus off-grid electricity access options: A review on the economic and environmental impacts**  
   Paloma Ortega-Arriaga, Oytun Babacan, Jenny Nelson, et al. — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.110864 · Cited by: 130
+  DOI: https://doi.org/10.1016/j.rser.2021.110864 · Cited by: 131
 
 - **A model of energy poverty and access: Estimating household electricity demand and appliance ownership**  
   Miguel Poblete-Cazenave, Shonali Pachauri — Energy Economics — 2021  
@@ -731,7 +731,7 @@
 
 - **Who is marginalized in energy justice? Amplifying community leader perspectives of energy transitions in Ghana**  
   Erin D. Baker, Destenie S. Nock, Todd Levin, et al. — Energy Research & Social Science — 2021  
-  DOI: https://doi.org/10.1016/j.erss.2021.101933 · Cited by: 74
+  DOI: https://doi.org/10.1016/j.erss.2021.101933 · Cited by: 75
 
 - **Influence of Electrification Pathways in the Electricity Sector of Ethiopia—Policy Implications Linking Spatial Electrification Analysis and Medium to Long-Term Energy Planning**  
   Ioannis Pappis, Andreas Sahlberg, Tewodros Walle Mekonnen, et al. — Energies — 2021  
@@ -1262,13 +1262,13 @@
   Munir Husein, Magda Moner‐Girona, Giacomo Falchetta, et al. — Heliyon — 2024  
   DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 28
 
+- **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
+  Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
+  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 25
+
 - **Generation capacity expansion planning with spatially-resolved electricity demand and increasing variable renewable energy supply: Perspectives from power pooling in West Africa**  
   Mounirah Bissiri, Pedro Moura, Ricardo C. Perez, et al. — Applied Energy — 2024  
   DOI: https://doi.org/10.1016/j.apenergy.2024.123115 · Cited by: 24
-
-- **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
-  Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
-  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 24
 
 - **The potential of electric agriculture and mobility for the least-cost rural electrification strategy in Sub-Saharan Africa**  
   Korbinian Götz, Philipp Rosner, Irénée Froissart, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
