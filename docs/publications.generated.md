@@ -13,13 +13,13 @@
   Awais Javeed Rana Muhammad Shahid Yaqub, Muhammad Umair Iftikhar, Syed Ali Abbas Kazmi, et al. — Results in Engineering — 2026  
   DOI: https://doi.org/10.1016/j.rineng.2026.109939 · Cited by: 8
 
+- **Responsible Artificial Intelligence for Earth observation: human rights and the EU AI act**  
+  Caroline Margaux Gevaert, Sanja Šćepanović, Nadia Bernaz, et al. — AI and Ethics — 2026  
+  DOI: https://doi.org/10.1007/s43681-026-01149-5 · Cited by: 4
+
 - **Geospatial electrification pathways for Sub-Saharan Africa: A systematic review of planning tools, implementation strategies, and socio-economic impacts**  
   Joseph Mpeera Ntayi, Sylvia Manjeri Aarakit, Herbert Murungi, et al. — Energy Research & Social Science — 2026  
   DOI: https://doi.org/10.1016/j.erss.2026.104540 · Cited by: 4
-
-- **Responsible Artificial Intelligence for Earth observation: human rights and the EU AI act**  
-  Caroline Margaux Gevaert, Sanja Šćepanović, Nadia Bernaz, et al. — AI and Ethics — 2026  
-  DOI: https://doi.org/10.1007/s43681-026-01149-5 · Cited by: 3
 
 - **Attention to detail: exploring effects of model resolution and complexity in geospatial electrification modelling**  
   Andreas Sahlberg, Alexandros Korkovelos, Christian Kabongo, et al. — Discover Energy — 2026  
@@ -30,7 +30,7 @@
   DOI: https://doi.org/10.21203/rs.3.rs-9179870/v1 · Cited by: 2
 
 - **Long-term least-cost geospatial electrification planning to bridge the electricity access gap: the case of Ethiopia**  
-  Adugnaw Lake Temesgen, Yibeltal T. Wassie, Getachew Bekele, et al. — Environmental Research Infrastructure and Sustainability — 2026  
+  Adugnaw Lake Temesgen, Yibeltal T. Wassie, Getachew Bekele, et al. — Environmental Research: Infrastructure and Sustainability — 2026  
   DOI: https://doi.org/10.1088/2634-4505/ae5556 · Cited by: 2
 
 - **Balancing equity and efficiency in transboundary water systems with Atkinson’s welfare function**  
@@ -62,7 +62,7 @@
   DOI: https://doi.org/10.1016/j.rset.2026.100138 · Cited by: 1
 
 - **Bridging modelling and justice: a scoping review for just energy access planning in sub-Saharan Africa**  
-  Giacomo Crevani, Emanuela Colombo — Environmental Research Energy — 2026  
+  Giacomo Crevani, Emanuela Colombo — Environmental Research: Energy — 2026  
   DOI: https://doi.org/10.1088/2753-3751/ae63d4 · Cited by: 1
 
 - **An Open Modelling Toolbox for consistent Energy and Power System Scenario Analyses**  
@@ -86,7 +86,7 @@
   DOI: https://doi.org/10.1007/s10708-026-11649-w · Cited by: 0
 
 - **Socio-technical transitions in rural electrification: a comparative analysis of government-led and private-led microgrid systems in Thailand**  
-  Chatchai Karuna, Sita Marie Syal — Environmental Research Energy — 2026  
+  Chatchai Karuna, Sita Marie Syal — Environmental Research: Energy — 2026  
   DOI: https://doi.org/10.1088/2753-3751/aec01a · Cited by: 0
 
 - **Potential assessment of rooftop photovoltaic in global cities considering economic feasibility**  
@@ -213,13 +213,13 @@
   Thet Thet Oo, Kang-wook Cho, Soojin Park — Energies — 2025  
   DOI: https://doi.org/10.3390/en18184988 · Cited by: 10
 
+- **IMPACCT: An integrated assessment model for policy and financial decision-making in energy planning**  
+  Naomi Tan, Ioannis Vrochidis, Hannah Luscombe, et al. — Energy Strategy Reviews — 2025  
+  DOI: https://doi.org/10.1016/j.esr.2025.101981 · Cited by: 10
+
 - **A geospatial perspective on electrification strategy in urbanizing Africa**  
   Jessica Kersey, Samuel B. Miles, Vivek Sakhrani, et al. — Applied Geography — 2025  
   DOI: https://doi.org/10.1016/j.apgeog.2025.103647 · Cited by: 10
-
-- **IMPACCT: An integrated assessment model for policy and financial decision-making in energy planning**  
-  Naomi Tan, Ioannis Vrochidis, Hannah Luscombe, et al. — Energy Strategy Reviews — 2025  
-  DOI: https://doi.org/10.1016/j.esr.2025.101981 · Cited by: 9
 
 - **Integrated geospatial modelling for the achievement of universal energy access in Kenya**  
   Babak Khavari, Andreas Sahlberg, Camilo Ramírez, et al. — npj Clean Energy — 2025  
@@ -228,6 +228,10 @@
 - **The Striking Impact of Natural Hazard Risk on Global Green Hydrogen Cost**  
   Maximilian Stargardt, Justus Hugenberg, Winkler, Christoph, et al. — RePEc: Research Papers in Economics — 2025  
   DOI: https://doi.org/10.48550/arxiv.2503.16009 · Cited by: 6
+
+- **The relative importance of uncertain parameters and structural formulation for electricity systems planning in Kenya and Benin**  
+  Nandi Moksnes, Will Usher — iScience — 2025  
+  DOI: https://doi.org/10.1016/j.isci.2025.111792 · Cited by: 6
 
 - **Prioritizing projects in rural electrification planning: Integrating MAUT with OnSSET**  
   Salisu R. Isihak, Uduak S. Akpan, Subhes Bhattarcharyya — Energy Strategy Reviews — 2025  
@@ -257,10 +261,6 @@
   Dimas Danar Dewa, Imam Buchori — Applied Spatial Analysis and Policy — 2025  
   DOI: https://doi.org/10.1007/s12061-025-09746-3 · Cited by: 6
 
-- **The relative importance of uncertain parameters and structural formulation for electricity systems planning in Kenya and Benin**  
-  Nandi Moksnes, Will Usher — iScience — 2025  
-  DOI: https://doi.org/10.1016/j.isci.2025.111792 · Cited by: 5
-
 - **Optimizing Spatial Input Data for Techno-Economic Modeling of Least-Cost Electrification Pathways in Zambia**  
   Katundu Imasiku, Gregory Ireland, Alison Hughes — Journal of Sustainable Development of Energy Water and Environment Systems — 2025  
   DOI: https://doi.org/10.13044/j.sdewes.d13.0549 · Cited by: 4
@@ -274,7 +274,7 @@
   DOI: https://doi.org/10.1016/j.eneco.2025.109033 · Cited by: 4
 
 - **An empirical assessment of community energy injustice in Makueni, Kenya**  
-  Sarah Anyango Odera, Jiska de Groot, Debbie Sparks, et al. — Environmental Research Energy — 2025  
+  Sarah Anyango Odera, Jiska de Groot, Debbie Sparks, et al. — Environmental Research: Energy — 2025  
   DOI: https://doi.org/10.1088/2753-3751/ae123c · Cited by: 4
 
 - **Mapping the Future Geoinformatics at the Crossroads of Sustainable Climate Change Resilience**  
@@ -325,6 +325,10 @@
   Boubou Bagré, Giacomo Falchetta, Jacques Nébié, et al. — Environmental Research Communications — 2025  
   DOI: https://doi.org/10.1088/2515-7620/ae256f · Cited by: 0
 
+- **Energy Policies and International Cooperation for Energy Access: The Case of Tanzania**  
+  Luisa Marchesini — Padova Digital University Archive (Ateneo di Padova) — 2025  
+  OpenAlex: https://openalex.org/W7250486963 · Cited by: 0
+
 - **ELECTRIFICATION STRATEGY FOR SUSTAINABLE RURAL AGRICULTURE: A LEAST COST ANALYSIS APPROACH**  
   Dominic Ugochukwu Ugwudike, A.O. Ekwue, Boniface Onyemaechi Anyaka, et al. — Nigerian Journal of Technology — 2025  
   DOI: https://doi.org/10.4314/njt.v44i2.17 · Cited by: 0
@@ -347,7 +351,7 @@
 
 - **Role of AI and IoT in Advancing Renewable Energy Use in Agriculture**  
   Mangirdas Morkūnas, Yufei Wang, Jinzhao Wei — Energies — 2024  
-  DOI: https://doi.org/10.3390/en17235984 · Cited by: 50
+  DOI: https://doi.org/10.3390/en17235984 · Cited by: 51
 
 - **MESSAGEix-GLOBIOM nexus module: integrating water sector and climate impacts**  
   Muhammad Awais, Adriano Vinca, Edward A. Byers, et al. — Geoscientific model development — 2024  
@@ -359,7 +363,7 @@
 
 - **The impacts of incentive policies on improving private investment for rural electrification in Nigeria – A geospatial study**  
   Munir Husein, Magda Moner‐Girona, Giacomo Falchetta, et al. — Heliyon — 2024  
-  DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 28
+  DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 29
 
 - **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
   Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
@@ -471,7 +475,7 @@
 
 - **Increasing spatial and temporal resolution in energy system optimisation model – The case of Kenya**  
   Nandi Moksnes, Mark Howells, Will Usher — Energy Strategy Reviews — 2023  
-  DOI: https://doi.org/10.1016/j.esr.2023.101263 · Cited by: 22
+  DOI: https://doi.org/10.1016/j.esr.2023.101263 · Cited by: 23
 
 - **Real Options and their application in renewable energy projects. State-of-the-art review**  
   Benjamín Murgas Téllez, Alvin Henao, Luceny Guzmán Acuña — Región Científica — 2023  
@@ -614,7 +618,7 @@
   DOI: https://doi.org/10.1016/j.esr.2022.101021 · Cited by: 35
 
 - **Rural electrification subsidy estimation: a spatial model development and case study**  
-  Lefu Maqelepo, Nathaniel J. Williams, Jay Taneja — Environmental Research Infrastructure and Sustainability — 2022  
+  Lefu Maqelepo, Nathaniel J. Williams, Jay Taneja — Environmental Research: Infrastructure and Sustainability — 2022  
   DOI: https://doi.org/10.1088/2634-4505/ac9711 · Cited by: 30
 
 - **Multi-stage optimization of rural electrification planning at regional level considering multiple criteria. Case study in Nigeria**  
@@ -626,8 +630,8 @@
   DOI: https://doi.org/10.3390/en15134517 · Cited by: 26
 
 - **Strategic low-cost energy investment opportunities and challenges towards achieving universal electricity access (SDG7) in forty-eight African nations**  
-  Ioannis Pappis — Environmental Research Infrastructure and Sustainability — 2022  
-  DOI: https://doi.org/10.1088/2634-4505/ac7900 · Cited by: 24
+  Ioannis Pappis — Environmental Research: Infrastructure and Sustainability — 2022  
+  DOI: https://doi.org/10.1088/2634-4505/ac7900 · Cited by: 25
 
 - **Solar model for Rural Communities: Analysis of Impact of a Grid-Connected Photovoltaic System in the Brazilian semi-arid region**  
   Wesly Jean, Antonio Cesar Pinho Brasil Junior — Journal of Sustainable Development of Energy Water and Environment Systems — 2022  
@@ -642,11 +646,11 @@
   DOI: https://doi.org/10.3390/math10081226 · Cited by: 20
 
 - **The need for agricultural productive uses in the national electrification plan of sub-Saharan African countries—a call to action for Ethiopia**  
-  Charles Van-Hein Sackey, Destenie S. Nock — Environmental Research Infrastructure and Sustainability — 2022  
+  Charles Van-Hein Sackey, Destenie S. Nock — Environmental Research: Infrastructure and Sustainability — 2022  
   DOI: https://doi.org/10.1088/2634-4505/ac611e · Cited by: 18
 
 - **Latent demand for electricity in sub-Saharan Africa: a review**  
-  Charles Van-Hein Sackey, Todd Levin, Destenie S. Nock — Environmental Research Infrastructure and Sustainability — 2022  
+  Charles Van-Hein Sackey, Todd Levin, Destenie S. Nock — Environmental Research: Infrastructure and Sustainability — 2022  
   DOI: https://doi.org/10.1088/2634-4505/ac5fb2 · Cited by: 18
 
 - **Geo-Enabled Sustainable Municipal Energy Planning for Comprehensive Accessibility: A Case in the New Federal Context of Nepal**  
@@ -723,7 +727,7 @@
 
 - **A critical review of literature on the nexus between central grid and off-grid solutions for expanding access to electricity in Sub-Saharan Africa and South Asia**  
   Subhes C. Bhattacharyya, Debajit Palit — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.110792 · Cited by: 95
+  DOI: https://doi.org/10.1016/j.rser.2021.110792 · Cited by: 96
 
 - **Mapping of affordability levels for photovoltaic-based electricity generation in the solar belt of sub-Saharan Africa, East Asia and South Asia**  
   Sandor Szabo, Irene Pinedo Pascua, Daniel Puig, et al. — Scientific Reports — 2021  
@@ -766,7 +770,7 @@
   DOI: https://doi.org/10.1016/j.renene.2021.06.133 · Cited by: 31
 
 - **Energy access investment, agricultural profitability, and rural development: time for an integrated approach**  
-  Giacomo Falchetta — Environmental Research Infrastructure and Sustainability — 2021  
+  Giacomo Falchetta — Environmental Research: Infrastructure and Sustainability — 2021  
   DOI: https://doi.org/10.1088/2634-4505/ac3017 · Cited by: 31
 
 - **A scenario discovery approach to least-cost electrification modelling in Burkina Faso**  
@@ -805,10 +809,6 @@
   Marco Raugei, Naomi Keena, Nick Novelli, et al. — Journal of Industrial Ecology — 2021  
   DOI: https://doi.org/10.1111/jiec.13129 · Cited by: 15
 
-- **A GIS-Based Approach to Estimate Electricity Requirements for Small-Scale Groundwater Irrigation**  
-  Anna Nilsson, Dimitrios Mentis, Alexandros Korkovelos, et al. — ISPRS International Journal of Geo-Information — 2021  
-  DOI: https://doi.org/10.3390/ijgi10110780 · Cited by: 13
-
 
 ## Works mentioning OnSSET (keyword search)
 
@@ -827,7 +827,7 @@
   DOI: https://doi.org/10.21203/rs.3.rs-9179870/v1 · Cited by: 2
 
 - **Long-term least-cost geospatial electrification planning to bridge the electricity access gap: the case of Ethiopia**  
-  Adugnaw Lake Temesgen, Yibeltal T. Wassie, Getachew Bekele, et al. — Environmental Research Infrastructure and Sustainability — 2026  
+  Adugnaw Lake Temesgen, Yibeltal T. Wassie, Getachew Bekele, et al. — Environmental Research: Infrastructure and Sustainability — 2026  
   DOI: https://doi.org/10.1088/2634-4505/ae5556 · Cited by: 2
 
 - **Scenarios for universal electricity access with spatial changes in urbanisation: The case of Kenya**  
@@ -990,6 +990,10 @@
   Jane Namaganda-Kiyimba, Shem Christopher Luwandaga, Peter Thorine Kyanzi, et al. — Zenodo (CERN European Organization for Nuclear Research) — 2026  
   DOI: https://doi.org/10.5281/zenodo.22809395 · Cited by: 0
 
+- **GIS-Based Assessment of Power Grid Expansion for Rural Electrification Planning and Decision-Making: A Case Study of Kamonyi District Rwanda**  
+  Patrick Mugabo, GASIRABO Aboubakar — Zenodo (CERN European Organization for Nuclear Research) — 2026  
+  DOI: https://doi.org/10.5281/zenodo.25118853 · Cited by: 0
+
 - **GIS datasets used in OnSSET based geospatial electrification analysis for Ethiopia**  
   Adugnaw Lake Temesgen, Dawit Habtu Gebremeskel — Zenodo (CERN European Organization for Nuclear Research) — 2026  
   DOI: https://doi.org/10.5281/zenodo.23110437 · Cited by: 0
@@ -1116,14 +1120,14 @@
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
 
-- **Credible energy-system modeling in African contexts: A structured review and cross-case synthesis**  
-  Dimitri Pinel, Kanchi Gashaw, Cheikh M F Kébé, et al. — Environmental Research Energy — 2026  
+- **Credible energy-system modeling in African contexts: a structured review and cross-case synthesis**  
+  Dimitri Pinel, Kanchi Gashaw, Cheikh M F Kébé, et al. — Environmental Research: Energy — 2026  
   DOI: https://doi.org/10.1088/2753-3751/aecb7a · Cited by: 0
 
 - **Corrigendum to “Least-cost electrification pathways for Senegal by 2030: A nationwide analysis using open-source spatial electrification tool (OnSSET)” [Energy Nexus 21 (2026) 100621]**  
@@ -1174,13 +1178,13 @@
   Sanli Faez, Vivien Barnier, Dimitrios Mentis — iScience — 2025  
   DOI: https://doi.org/10.1016/j.isci.2025.112093 · Cited by: 10
 
+- **IMPACCT: An integrated assessment model for policy and financial decision-making in energy planning**  
+  Naomi Tan, Ioannis Vrochidis, Hannah Luscombe, et al. — Energy Strategy Reviews — 2025  
+  DOI: https://doi.org/10.1016/j.esr.2025.101981 · Cited by: 10
+
 - **A geospatial perspective on electrification strategy in urbanizing Africa**  
   Jessica Kersey, Samuel B. Miles, Vivek Sakhrani, et al. — Applied Geography — 2025  
   DOI: https://doi.org/10.1016/j.apgeog.2025.103647 · Cited by: 10
-
-- **IMPACCT: An integrated assessment model for policy and financial decision-making in energy planning**  
-  Naomi Tan, Ioannis Vrochidis, Hannah Luscombe, et al. — Energy Strategy Reviews — 2025  
-  DOI: https://doi.org/10.1016/j.esr.2025.101981 · Cited by: 9
 
 - **Integrated geospatial modelling for the achievement of universal energy access in Kenya**  
   Babak Khavari, Andreas Sahlberg, Camilo Ramírez, et al. — npj Clean Energy — 2025  
@@ -1260,11 +1264,7 @@
 
 - **The impacts of incentive policies on improving private investment for rural electrification in Nigeria – A geospatial study**  
   Munir Husein, Magda Moner‐Girona, Giacomo Falchetta, et al. — Heliyon — 2024  
-  DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 28
-
-- **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
-  Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
-  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 25
+  DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 29
 
 - **Generation capacity expansion planning with spatially-resolved electricity demand and increasing variable renewable energy supply: Perspectives from power pooling in West Africa**  
   Mounirah Bissiri, Pedro Moura, Ricardo C. Perez, et al. — Applied Energy — 2024  
