@@ -1214,10 +1214,6 @@
   Adugnaw Lake Temesgen, Yibeltal T. Wassie, Getachew Bekele, et al. — Energy Strategy Reviews — 2025  
   DOI: https://doi.org/10.1016/j.esr.2025.101931 · Cited by: 4
 
-- **Applying soft-link and geospatial methods for optimal hybrid microgrids and electric network designs: A case study on rural Mozambique settings**  
-  Berino Francisco Silinto, Darlain Irenee Edeme, Silvia Corigliano, et al. — Energy Sustainable Development/Energy for sustainable development — 2025  
-  DOI: https://doi.org/10.1016/j.esd.2025.101790 · Cited by: 2
-
 - **The long term WEF modelling tool for investment planning and optimisation**  
   CORDIS — 2025  
   OpenAlex: https://openalex.org/W7245853477 · Cited by: 0
@@ -1293,4 +1289,8 @@
 - **IntiGIS-Local: A Geospatial Approach to Assessing Rural Electrification Alternatives for Sustainable Socio-Economic Development in Isolated Communities—A Case Study of Guasasa, Cuba**  
   Javier Domínguez, Carlo Bellini, Luis Arribas, et al. — Energies — 2024  
   DOI: https://doi.org/10.3390/en17153835 · Cited by: 10
+
+- **Optimal Electrification Using Renewable Energies: Microgrid Installation Model with Combined Mixture k-Means Clustering Algorithm, Mixed Integer Linear Programming, and Onsset Method**  
+  Kabe Moyème, Yao Bokovi, Kwami Senam Sedzro, et al. — Energies — 2024  
+  DOI: https://doi.org/10.3390/en17123022 · Cited by: 8
 
