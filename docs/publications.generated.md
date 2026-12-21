@@ -306,7 +306,7 @@
   DOI: https://doi.org/10.46830/wripn.23.00040 · Cited by: 6
 
 - **Optimizing Spatial Input Data for Techno-Economic Modeling of Least-Cost Electrification Pathways in Zambia**  
-  Katundu Imasiku, Gregory Ireland, Alison Hughes — Journal of Sustainable Development of Energy Water and Environment Systems — 2025  
+  Katundu Imasiku, Gregory Ireland, Alison Hughes — Journal of Sustainable Development of Energy, Water and Environment Systems — 2025  
   DOI: https://doi.org/10.13044/j.sdewes.d13.0549 · Cited by: 4
 
 - **Long-term spatially explicit electricity demand scenarios for rural electrification: The case of Ethiopia**  
@@ -531,7 +531,7 @@
 
 - **A planar facility location–allocation problem with fixed and/or variable cost structures for rural electrification**  
   Beste Akbaş, Ayse Selin Kocaman — Computers & Operations Research — 2023  
-  DOI: https://doi.org/10.1016/j.cor.2023.106202 · Cited by: 12
+  DOI: https://doi.org/10.1016/j.cor.2023.106202 · Cited by: 13
 
 - **Comparison of Least-Cost Pathways towards Universal Electricity Access in Somalia over Different Timelines**  
   Andreas Sahlberg, Babak Khavari, Ismail Mohamed, et al. — Energies — 2023  
@@ -686,7 +686,7 @@
   DOI: https://doi.org/10.1016/j.esr.2022.101020 · Cited by: 23
 
 - **Solar model for Rural Communities: Analysis of Impact of a Grid-Connected Photovoltaic System in the Brazilian semi-arid region**  
-  Wesly Jean, Antonio Cesar Pinho Brasil Junior — Journal of Sustainable Development of Energy Water and Environment Systems — 2022  
+  Wesly Jean, Antonio Cesar Pinho Brasil Junior — Journal of Sustainable Development of Energy, Water and Environment Systems — 2022  
   DOI: https://doi.org/10.13044/j.sdewes.d9.0405 · Cited by: 22
 
 - **Optimizing PV Microgrid Isolated Electrification Projects—A Case Study in Ecuador**  
@@ -761,13 +761,13 @@
   Paloma Ortega-Arriaga, Oytun Babacan, Jenny Nelson, et al. — Renewable and Sustainable Energy Reviews — 2021  
   DOI: https://doi.org/10.1016/j.rser.2021.110864 · Cited by: 135
 
+- **Rural electrification: An overview of optimization methods**  
+  Beste Akbaş, Ayse Selin Kocaman, Destenie S. Nock, et al. — Renewable and Sustainable Energy Reviews — 2021  
+  DOI: https://doi.org/10.1016/j.rser.2021.111935 · Cited by: 105
+
 - **A model of energy poverty and access: Estimating household electricity demand and appliance ownership**  
   Miguel Poblete-Cazenave, Shonali Pachauri — Energy Economics — 2021  
   DOI: https://doi.org/10.1016/j.eneco.2021.105266 · Cited by: 105
-
-- **Rural electrification: An overview of optimization methods**  
-  Beste Akbaş, Ayse Selin Kocaman, Destenie S. Nock, et al. — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.111935 · Cited by: 104
 
 - **The role of regulatory, market and governance risk for electricity access investment in sub-Saharan Africa**  
   Giacomo Falchetta, Anteneh G. Dagnachew, Andries F. Hof, et al. — Energy Sustainable Development/Energy for sustainable development — 2021  
@@ -833,6 +833,10 @@
 - **Nationalist versus regional approaches for increased battery mineral value addition in Southern Africa**  
   Karla Cervantes Barron, Raghav Pant, Baptiste Andrieu, et al. — Research Square — 2026  
   DOI: https://doi.org/10.21203/rs.3.rs-9179870/v1 · Cited by: 2
+
+- **Energy Modelling Research Landscape in Kenya: A Systematic Review**  
+  Neve Fields, Boniface Kinyanjui, Edward D. Brown, et al. — International Journal of Energy Research — 2026  
+  DOI: https://doi.org/10.1155/er/6157736 · Cited by: 2
 
 - **Guidelines for how to develop clean energy and power systems in an African region**  
   Dimitri Pinel, Ingeborg Graabak, Cheikh Mouhamed Fadel Kébé, et al. — Zenodo (CERN European Organization for Nuclear Research) — 2026  
@@ -1036,11 +1040,11 @@
 
 - **GEOSPATIAL ELECTRIFICATION MODELLING FOR ZAMBIA USING ONSSET**  
   Hassan Phiri — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.21499732 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.21517053 · Cited by: 0
 
 - **GEOSPATIAL ELECTRIFICATION MODELLING FOR ZAMBIA USING ONSSET**  
   Hassan Phiri — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.21517053 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.21499732 · Cited by: 0
 
 - **From energy model outputs to policy uptake: political economy-informed energy system modelling in developing countries**  
   Phemelo Tamasiga, Benard Musekese Wabukala, Bright Mutuma Gitari, et al. — Renewable and Sustainable Energy Transition — 2026  
@@ -1203,7 +1207,7 @@
   DOI: https://doi.org/10.46830/wripn.23.00040 · Cited by: 6
 
 - **Optimizing Spatial Input Data for Techno-Economic Modeling of Least-Cost Electrification Pathways in Zambia**  
-  Katundu Imasiku, Gregory Ireland, Alison Hughes — Journal of Sustainable Development of Energy Water and Environment Systems — 2025  
+  Katundu Imasiku, Gregory Ireland, Alison Hughes — Journal of Sustainable Development of Energy, Water and Environment Systems — 2025  
   DOI: https://doi.org/10.13044/j.sdewes.d13.0549 · Cited by: 4
 
 - **Long-term spatially explicit electricity demand scenarios for rural electrification: The case of Ethiopia**  
@@ -1261,10 +1265,6 @@
 - **Generation capacity expansion planning with spatially-resolved electricity demand and increasing variable renewable energy supply: Perspectives from power pooling in West Africa**  
   Mounirah Bissiri, Pedro Moura, Ricardo C. Perez, et al. — Applied Energy — 2024  
   DOI: https://doi.org/10.1016/j.apenergy.2024.123115 · Cited by: 26
-
-- **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
-  Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
-  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 26
 
 - **The potential of electric agriculture and mobility for the least-cost rural electrification strategy in Sub-Saharan Africa**  
   Korbinian Götz, Philipp Rosner, Irénée Froissart, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
