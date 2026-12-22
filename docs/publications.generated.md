@@ -30,7 +30,7 @@
   DOI: https://doi.org/10.1088/2634-4505/ae5556 · Cited by: 3
 
 - **Attention to detail: exploring effects of model resolution and complexity in geospatial electrification modelling**  
-  Andreas Sahlberg, Alexandros Korkovelos, Christian Kabongo, et al. — Discover Energy — 2026  
+  Andreas Sahlberg, Alexandros Korkovelos, Christian M. Kabongo, et al. — Discover Energy — 2026  
   DOI: https://doi.org/10.1007/s43937-025-00117-0 · Cited by: 3
 
 - **Nationalist versus regional approaches for increased battery mineral value addition in Southern Africa**  
@@ -391,7 +391,7 @@
 
 - **Lost in the dark: A survey of energy poverty from space**  
   Brian Min, Zachary P. O’Keeffe, Babatunde Abidoye, et al. — Joule — 2024  
-  DOI: https://doi.org/10.1016/j.joule.2024.05.001 · Cited by: 92
+  DOI: https://doi.org/10.1016/j.joule.2024.05.001 · Cited by: 93
 
 - **Role of AI and IoT in Advancing Renewable Energy Use in Agriculture**  
   Mangirdas Morkūnas, Yufei Wang, Jinzhao Wei — Energies — 2024  
@@ -495,11 +495,11 @@
 
 - **GIS-based multicriteria decision analysis for spatial planning of solar photovoltaic power plants in Çanakkale province, Turkey**  
   Canan Kocabaldır, Mehmet Ali Yücel — Renewable Energy — 2023  
-  DOI: https://doi.org/10.1016/j.renene.2023.05.075 · Cited by: 73
+  DOI: https://doi.org/10.1016/j.renene.2023.05.075 · Cited by: 74
 
 - **The cost of electrifying all households in 40 Sub-Saharan African countries by 2030**  
   Florian Egli, Churchill Agutu, Bjarne Steffen, et al. — Nature Communications — 2023  
-  DOI: https://doi.org/10.1038/s41467-023-40612-3 · Cited by: 60
+  DOI: https://doi.org/10.1038/s41467-023-40612-3 · Cited by: 61
 
 - **An integrated assessment framework of renewable based Microgrid deployment for remote isolated area electrification across different climatic zones and future grid extensions**  
   Z. A. Qureshi, Syed Ali Abbas Kazmi, Safdar Mushtaq, et al. — Sustainable Cities and Society — 2023  
@@ -741,6 +741,10 @@
   Mirelys Torres Pérez, María Rodríguez Gámez, Antonio Vázquez Pérez, et al. — Acta Scientiarum Polonorum Administratio Locorum — 2022  
   DOI: https://doi.org/10.31648/aspal.7005 · Cited by: 2
 
+- **Scalable spatial design of electricity access systems**  
+  Alycia Leonard — Oxford University Research Archive (ORA) (University of Oxford) — 2022  
+  DOI: https://doi.org/10.5287/ora-rj16mvryx · Cited by: 2
+
 - **Multi-Stage Stochastic Electrification Planning under Demand Uncertainty**  
   Yuang Chen, Beste Basciftci, Valerie M. Thomas — IEEE PES/IAS PowerAfrica Conference (PowerAfrica) — 2022  
   DOI: https://doi.org/10.1109/powerafrica53997.2022.9905247 · Cited by: 1
@@ -759,15 +763,15 @@
 
 - **Grid versus off-grid electricity access options: A review on the economic and environmental impacts**  
   Paloma Ortega-Arriaga, Oytun Babacan, Jenny Nelson, et al. — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.110864 · Cited by: 135
+  DOI: https://doi.org/10.1016/j.rser.2021.110864 · Cited by: 136
+
+- **A model of energy poverty and access: Estimating household electricity demand and appliance ownership**  
+  Miguel Poblete-Cazenave, Shonali Pachauri — Energy Economics — 2021  
+  DOI: https://doi.org/10.1016/j.eneco.2021.105266 · Cited by: 107
 
 - **Rural electrification: An overview of optimization methods**  
   Beste Akbaş, Ayse Selin Kocaman, Destenie S. Nock, et al. — Renewable and Sustainable Energy Reviews — 2021  
   DOI: https://doi.org/10.1016/j.rser.2021.111935 · Cited by: 105
-
-- **A model of energy poverty and access: Estimating household electricity demand and appliance ownership**  
-  Miguel Poblete-Cazenave, Shonali Pachauri — Energy Economics — 2021  
-  DOI: https://doi.org/10.1016/j.eneco.2021.105266 · Cited by: 105
 
 - **The role of regulatory, market and governance risk for electricity access investment in sub-Saharan Africa**  
   Giacomo Falchetta, Anteneh G. Dagnachew, Andries F. Hof, et al. — Energy Sustainable Development/Energy for sustainable development — 2021  
@@ -779,7 +783,7 @@
 
 - **Mapping of affordability levels for photovoltaic-based electricity generation in the solar belt of sub-Saharan Africa, East Asia and South Asia**  
   Sandor Szabo, Irene Pinedo Pascua, Daniel Puig, et al. — Scientific Reports — 2021  
-  DOI: https://doi.org/10.1038/s41598-021-82638-x · Cited by: 81
+  DOI: https://doi.org/10.1038/s41598-021-82638-x · Cited by: 82
 
 - **Who is marginalized in energy justice? Amplifying community leader perspectives of energy transitions in Ghana**  
   Erin D. Baker, Destenie S. Nock, Todd Levin, et al. — Energy Research & Social Science — 2021  
@@ -787,7 +791,7 @@
 
 - **The role of residential air circulation and cooling demand for electrification planning: Implications of climate change in sub-Saharan Africa**  
   Giacomo Falchetta, Malcolm Mistry — Energy Economics — 2021  
-  DOI: https://doi.org/10.1016/j.eneco.2021.105307 · Cited by: 70
+  DOI: https://doi.org/10.1016/j.eneco.2021.105307 · Cited by: 71
 
 - **Influence of Electrification Pathways in the Electricity Sector of Ethiopia—Policy Implications Linking Spatial Electrification Analysis and Medium to Long-Term Energy Planning**  
   Ioannis Pappis, Andreas Sahlberg, Tewodros Walle Mekonnen, et al. — Energies — 2021  
@@ -804,10 +808,6 @@
 - **The M-LED platform: advancing electricity demand assessment for communities living in energy poverty**  
   Giacomo Falchetta, Nicolò Stevanato, Magda Moner‐Girona, et al. — Environmental Research Letters — 2021  
   DOI: https://doi.org/10.1088/1748-9326/ac0cab · Cited by: 46
-
-- **Data-driven appraisal of renewable energy potentials for sustainable freshwater production in Africa**  
-  Paolo De Angelis, Marta Tuninetti, Luca Bergamasco, et al. — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.111414 · Cited by: 45
 
 
 ## Works mentioning OnSSET (keyword search)
@@ -827,16 +827,12 @@
   DOI: https://doi.org/10.1088/2634-4505/ae5556 · Cited by: 3
 
 - **Attention to detail: exploring effects of model resolution and complexity in geospatial electrification modelling**  
-  Andreas Sahlberg, Alexandros Korkovelos, Christian Kabongo, et al. — Discover Energy — 2026  
+  Andreas Sahlberg, Alexandros Korkovelos, Christian M. Kabongo, et al. — Discover Energy — 2026  
   DOI: https://doi.org/10.1007/s43937-025-00117-0 · Cited by: 3
 
 - **Nationalist versus regional approaches for increased battery mineral value addition in Southern Africa**  
   Karla Cervantes Barron, Raghav Pant, Baptiste Andrieu, et al. — Research Square — 2026  
   DOI: https://doi.org/10.21203/rs.3.rs-9179870/v1 · Cited by: 2
-
-- **Energy Modelling Research Landscape in Kenya: A Systematic Review**  
-  Neve Fields, Boniface Kinyanjui, Edward D. Brown, et al. — International Journal of Energy Research — 2026  
-  DOI: https://doi.org/10.1155/er/6157736 · Cited by: 2
 
 - **Guidelines for how to develop clean energy and power systems in an African region**  
   Dimitri Pinel, Ingeborg Graabak, Cheikh Mouhamed Fadel Kébé, et al. — Zenodo (CERN European Organization for Nuclear Research) — 2026  
@@ -960,11 +956,11 @@
 
 - **Least-Cost Electrification Pathways for Universal Electricity Access in Rwanda: An OnSSET Modelling Analysis**  
   Jovine NSEKANABANGA — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.21510415 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.21510646 · Cited by: 0
 
 - **Least-Cost Electrification Pathways for Universal Electricity Access in Rwanda: An OnSSET Modelling Analysis**  
   Jovine NSEKANABANGA — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.21510646 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.21510415 · Cited by: 0
 
 - **Least-Cost Electrification Pathways for Cambodia: Geospatial Analysis Using OnSSET**  
   Coralie Kowalski — Zenodo (CERN European Organization for Nuclear Research) — 2026  
@@ -1040,11 +1036,11 @@
 
 - **GEOSPATIAL ELECTRIFICATION MODELLING FOR ZAMBIA USING ONSSET**  
   Hassan Phiri — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.21517053 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.21499732 · Cited by: 0
 
 - **GEOSPATIAL ELECTRIFICATION MODELLING FOR ZAMBIA USING ONSSET**  
   Hassan Phiri — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.21499732 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.21517053 · Cited by: 0
 
 - **From energy model outputs to policy uptake: political economy-informed energy system modelling in developing countries**  
   Phemelo Tamasiga, Benard Musekese Wabukala, Bright Mutuma Gitari, et al. — Renewable and Sustainable Energy Transition — 2026  
@@ -1265,6 +1261,10 @@
 - **Generation capacity expansion planning with spatially-resolved electricity demand and increasing variable renewable energy supply: Perspectives from power pooling in West Africa**  
   Mounirah Bissiri, Pedro Moura, Ricardo C. Perez, et al. — Applied Energy — 2024  
   DOI: https://doi.org/10.1016/j.apenergy.2024.123115 · Cited by: 26
+
+- **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
+  Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
+  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 26
 
 - **The potential of electric agriculture and mobility for the least-cost rural electrification strategy in Sub-Saharan Africa**  
   Korbinian Götz, Philipp Rosner, Irénée Froissart, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
