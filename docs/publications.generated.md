@@ -429,13 +429,13 @@
   Phemelo Tamasiga, Helen N. Onyeaka, Malebogo Bakwena, et al. — International Journal of Sustainable Energy — 2024  
   DOI: https://doi.org/10.1080/14786451.2024.2362334 · Cited by: 21
 
+- **GIS-facilitated procedure for optimal rural electrification planning: A case study in Naeder, Ethiopia**  
+  Aleksandar Dimovski, Zahra Pezham, Mohammad Hossein Ahmadi, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
+  DOI: https://doi.org/10.1016/j.esd.2024.101520 · Cited by: 21
+
 - **Can renewable energy prosumerism cater for sufficiency and inclusion?**  
   Inês S. Campos, Marius Støylen Korsnes, Nicola Labanca, et al. — Renewable and Sustainable Energy Reviews — 2024  
   DOI: https://doi.org/10.1016/j.rser.2024.114410 · Cited by: 21
-
-- **GIS-facilitated procedure for optimal rural electrification planning: A case study in Naeder, Ethiopia**  
-  Aleksandar Dimovski, Zahra Pezham, Mohammad Hossein Ahmadi, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
-  DOI: https://doi.org/10.1016/j.esd.2024.101520 · Cited by: 20
 
 - **Assessing the impacts of irrigation loads and capital subsidies on minigrids: A case study of Kenya**  
   Fhazhil Wamalwa, Reagan Wafula, Charles Kagiri — Renewable energy focus — 2024  
@@ -645,13 +645,13 @@
   Fabian Heymann, Tatjana Milojevic, Andrei Covatariu, et al. — Energy — 2022  
   DOI: https://doi.org/10.1016/j.energy.2022.125521 · Cited by: 79
 
+- **A renewable energy-centred research agenda for planning and financing Nexus development objectives in rural sub-Saharan Africa**  
+  Giacomo Falchetta, Adedoyin Adeleke, Mohammed Awais, et al. — Energy Strategy Reviews — 2022  
+  DOI: https://doi.org/10.1016/j.esr.2022.100922 · Cited by: 54
+
 - **Evolution of GIS-based rural electrification planning models and an application of OnSSET in Nigeria**  
   Salisu R. Isihak, Uduak S. Akpan, Subhes C. Bhattacharyya — Renewable and Sustainable Energy Transition — 2022  
   DOI: https://doi.org/10.1016/j.rset.2022.100019 · Cited by: 53
-
-- **A renewable energy-centred research agenda for planning and financing Nexus development objectives in rural sub-Saharan Africa**  
-  Giacomo Falchetta, Adedoyin Adeleke, Mohammed Awais, et al. — Energy Strategy Reviews — 2022  
-  DOI: https://doi.org/10.1016/j.esr.2022.100922 · Cited by: 53
 
 - **Enhancing sustainable development via low carbon energy transition approaches**  
   Alwin Long, Mazlin Bin MOKHTAR, Minhaz Farid Ahmed, et al. — Journal of Cleaner Production — 2022  
@@ -783,7 +783,7 @@
 
 - **A critical review of literature on the nexus between central grid and off-grid solutions for expanding access to electricity in Sub-Saharan Africa and South Asia**  
   Subhes C. Bhattacharyya, Debajit Palit — Renewable and Sustainable Energy Reviews — 2021  
-  DOI: https://doi.org/10.1016/j.rser.2021.110792 · Cited by: 97
+  DOI: https://doi.org/10.1016/j.rser.2021.110792 · Cited by: 98
 
 - **Mapping of affordability levels for photovoltaic-based electricity generation in the solar belt of sub-Saharan Africa, East Asia and South Asia**  
   Sandor Szabo, Irene Pinedo Pascua, Daniel Puig, et al. — Scientific Reports — 2021  
@@ -1116,11 +1116,11 @@
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
 
 - **CÔTE D'IVOIRE ELECTRIFICATION PLANNING USING GEOSPATIAL MODELLING (OnSSET)**  
   Alloubra Marie Emmanuelle AFFAINIE GASSON, Stella Chelangat Mutai, Nicky Middleton — Zenodo (CERN European Organization for Nuclear Research) — 2026  
-  DOI: https://doi.org/10.5281/zenodo.18504203 · Cited by: 0
+  DOI: https://doi.org/10.5281/zenodo.18502901 · Cited by: 0
 
 - **Credible energy-system modeling in African contexts: a structured review and cross-case synthesis**  
   Dimitri Pinel, Kanchwodia Gashaw, Cheikh M F Kébé, et al. — Environmental Research: Energy — 2026  
@@ -1272,7 +1272,7 @@
 
 - **GIS-facilitated procedure for optimal rural electrification planning: A case study in Naeder, Ethiopia**  
   Aleksandar Dimovski, Zahra Pezham, Mohammad Hossein Ahmadi, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
-  DOI: https://doi.org/10.1016/j.esd.2024.101520 · Cited by: 20
+  DOI: https://doi.org/10.1016/j.esd.2024.101520 · Cited by: 21
 
 - **Leapfrogging the darkness: contextualising the meaning of energy transitions for African countries**  
   Sebastian Hendrik Sterl, Rebekah G. Shirley, Mary Githinji, et al. — Progress in Energy — 2024  
