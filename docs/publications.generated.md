@@ -173,6 +173,10 @@
   Nicolò Stevanato, Cristina Dominguez — Research for Development — 2026  
   DOI: https://doi.org/10.1007/978-3-032-32371-2_5 · Cited by: 0
 
+- **Decentralized renewable energy pathways for sustainable electricity access in Chad: A policy, governance, and spatial analysis**  
+  Caleb Mbaiogaou, Ravi Samikannu, Patricia Makepe, et al. — Energy Policy — 2026  
+  DOI: https://doi.org/10.1016/j.enpol.2026.115785 · Cited by: 0
+
 - **Decentralized Infrastructure and Development: Distributed Energy, Digital Connectivity, and Localized Economic Transformation**  
   Hunter Hughes — Zenodo (CERN European Organization for Nuclear Research) — 2026  
   DOI: https://doi.org/10.5281/zenodo.24705367 · Cited by: 0
@@ -239,7 +243,7 @@
 
 - **Off-grid PV systems modelling and optimisation for rural communities - leveraging understandability and interpretability of modelling tools**  
   Rundong Liao, Massimiliano Manfren, Benedetto Nastasi — Energy — 2025  
-  DOI: https://doi.org/10.1016/j.energy.2025.135948 · Cited by: 29
+  DOI: https://doi.org/10.1016/j.energy.2025.135948 · Cited by: 30
 
 - **Topic: Geospatial evaluation of solar potential for hydrogen production site suitability: GIS-MCDA approach for off-grid and utility or large-scale systems over Niger**  
   Bachirou Djibo Boubé, Ramchandra Bhandari, Moussa Mounkaila Saley, et al. — Energy Reports — 2025  
@@ -415,11 +419,11 @@
 
 - **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
   Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
-  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 26
+  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 27
 
 - **African continent: Rich land of minerals and energy sources**  
   Anwaar O. Ali, Asmaa S. Morshedy, Adel A. El–Zahhar, et al. — Inorganic Chemistry Communications — 2024  
-  DOI: https://doi.org/10.1016/j.inoche.2024.113123 · Cited by: 23
+  DOI: https://doi.org/10.1016/j.inoche.2024.113123 · Cited by: 24
 
 - **The potential of electric agriculture and mobility for the least-cost rural electrification strategy in Sub-Saharan Africa**  
   Korbinian Götz, Philipp Rosner, Irénée Froissart, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
@@ -735,7 +739,7 @@
 
 - **Microbiological Digestion of Agricultural Biomass**  
   Sangita Agarwal, Soumendra Darbar, Srimoyee Saha, et al. — Wiley eBooks — 2022  
-  DOI: https://doi.org/10.1002/9781119808428.ch5 · Cited by: 4
+  DOI: https://doi.org/10.1002/9781119808428.ch5 · Cited by: 5
 
 - **Transition of the African Power System to Renewable Energies – A Case Study**  
   Robert Gaugl, Sonja Wogrin, Udo Bachhiesl — 2022  
@@ -805,10 +809,6 @@
   Blessing Ugwoke, S. Sulemanu, Stefano Paolo Corgnati, et al. — Renewable and Sustainable Energy Reviews — 2021  
   DOI: https://doi.org/10.1016/j.rser.2021.110983 · Cited by: 58
 
-- **Rural electrification planning based on graph theory and geospatial data: A realistic topology oriented approach**  
-  Vinicius Gadelha, Silvia Corigliano, Aleksandar Dimovski, et al. — Sustainable Energy, Grids and Networks — 2021  
-  DOI: https://doi.org/10.1016/j.segan.2021.100525 · Cited by: 50
-
 
 ## Works mentioning OnSSET (keyword search)
 
@@ -845,6 +845,10 @@
 - **Energy supply and public sector performance in Calabar municipality, Cross River State- Nigeria**  
   Itojong Anthony AYAMBA, Christiana Efiong Awatt, Sylvester Effefiom Nsa, et al. — World Journal of Advanced Research and Reviews — 2026  
   DOI: https://doi.org/10.30574/wjarr.2026.29.3.0695 · Cited by: 1
+
+- **Comparative least-cost electrification pathways in West Africa: A spatially explicit analysis using OnSSET**  
+  Adama Sarr, Cheikh Mouhamed Fadel Kébé, Dan-Baibe Sébastien Ahmany, et al. — Energy Strategy Reviews — 2026  
+  DOI: https://doi.org/10.1016/j.esr.2026.102319 · Cited by: 1
 
 - **An Open Modelling Toolbox for consistent Energy and Power System Scenario Analyses**  
   Ingeborg Graabak, Sandrine Charousset-Brignol, Luis Olmos, et al. — International Conference on the European Energy Market (EEM) — 2026  
@@ -1134,10 +1138,6 @@
   Daniel Adshead, Scott Thacker, Raghav Pant, et al. — Sustainable Futures — 2026  
   DOI: https://doi.org/10.1016/j.sftr.2026.102219 · Cited by: 0
 
-- **Comparative least-cost electrification pathways in West Africa: A spatially explicit analysis using OnSSET**  
-  Adama Sarr, Cheikh Mouhamed Fadel Kébé, Dan-Baibe Sébastien Ahmany, et al. — Energy Strategy Reviews — 2026  
-  DOI: https://doi.org/10.1016/j.esr.2026.102319 · Cited by: 0
-
 - **Climate hazard screening in energy access planning for sub-Saharan Africa**  
   Daniel Adshead, Scott Thacker, Raghav Pant, et al. — Sustainable Futures — 2026  
   DOI: https://doi.org/10.1016/j.sftr.2026.102146 · Cited by: 0
@@ -1258,13 +1258,13 @@
   Munir Husein, Magda Moner‐Girona, Giacomo Falchetta, et al. — Heliyon — 2024  
   DOI: https://doi.org/10.1016/j.heliyon.2024.e27440 · Cited by: 29
 
+- **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
+  Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
+  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 27
+
 - **Generation capacity expansion planning with spatially-resolved electricity demand and increasing variable renewable energy supply: Perspectives from power pooling in West Africa**  
   Mounirah Bissiri, Pedro Moura, Ricardo C. Perez, et al. — Applied Energy — 2024  
   DOI: https://doi.org/10.1016/j.apenergy.2024.123115 · Cited by: 26
-
-- **Carbon pricing and system reliability impacts on pathways to universal electricity access in Africa**  
-  Hamish Beath, Shivika Mittal, Sheridan Few, et al. — Nature Communications — 2024  
-  DOI: https://doi.org/10.1038/s41467-024-48450-7 · Cited by: 26
 
 - **The potential of electric agriculture and mobility for the least-cost rural electrification strategy in Sub-Saharan Africa**  
   Korbinian Götz, Philipp Rosner, Irénée Froissart, et al. — Energy Sustainable Development/Energy for sustainable development — 2024  
