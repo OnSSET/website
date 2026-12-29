@@ -178,7 +178,7 @@
   DOI: https://doi.org/10.1016/j.enpol.2026.115785 · Cited by: 0
 
 - **Decentralized Infrastructure and Development: Distributed Energy, Digital Connectivity, and Localized Economic Transformation**  
-  Hunter Hughes — Zenodo (CERN European Organization for Nuclear Research) — 2026  
+  Hunter Hughes — RePEc: Research Papers in Economics — 2026  
   DOI: https://doi.org/10.5281/zenodo.24705367 · Cited by: 0
 
 - **Decentralised energy planning for sustainable development: Challenges and best practices in a polycentric governance system**  
@@ -787,7 +787,7 @@
 
 - **The role of regulatory, market and governance risk for electricity access investment in sub-Saharan Africa**  
   Giacomo Falchetta, Anteneh G. Dagnachew, Andries F. Hof, et al. — Energy Sustainable Development/Energy for sustainable development — 2021  
-  DOI: https://doi.org/10.1016/j.esd.2021.04.002 · Cited by: 100
+  DOI: https://doi.org/10.1016/j.esd.2021.04.002 · Cited by: 101
 
 - **A critical review of literature on the nexus between central grid and off-grid solutions for expanding access to electricity in Sub-Saharan Africa and South Asia**  
   Subhes C. Bhattacharyya, Debajit Palit — Renewable and Sustainable Energy Reviews — 2021  
@@ -807,7 +807,7 @@
 
 - **Influence of Electrification Pathways in the Electricity Sector of Ethiopia—Policy Implications Linking Spatial Electrification Analysis and Medium to Long-Term Energy Planning**  
   Ioannis Pappis, Andreas Sahlberg, Tewodros Walle Mekonnen, et al. — Energies — 2021  
-  DOI: https://doi.org/10.3390/en14041209 · Cited by: 66
+  DOI: https://doi.org/10.3390/en14041209 · Cited by: 67
 
 
 ## Works mentioning OnSSET (keyword search)
